@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-29T23:01:18.909Z",
+    "theme": "relative-strength",
+    "text": "$ETH slipped 0.505% against $BTC, so it's losing relative strength. $BTC itself dropped 0.034% in the last 24 h, barely moving. The 20-coin basket fell about 0.141%, meaning $BTC outperformed the average alt. ETH's pullback versus BTC is the biggest dip among the three, while the broader alt group lagged behind both. All three pairs are in the red, but $BTC held the edge. Nothing wild, just a modest slide across the board.",
+    "postId": 393634114850017,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393634114850017?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-11-29T19:46:36.350Z",
     "theme": "daily-recap",
     "text": "$BTC surged to $60,415, up 1.8% and tested $61K before easing back to the low-$58K range. Volume hit ~15.0k, pushing quote volume past $890 M.\n\n$ETH edged higher to $1,667, a 1.3% gain, flirting with the $1,681 high while staying above $1,603. Trade flow was solid, ~201.7k coins moving, $331 M on the books.\n\n$BNB climbed to $558, up 1.3% from $540, brushing its $562 peak. Around 100.8k BNB changed hands, generating $55.6 M in quote volume.\n\nWatch the $BTC low-$58K support; if it holds, the next bounce could test the $60.5K-$61K corridor again.",
@@ -201,12 +208,5 @@
     "text": "$BTC held near $60,760, up about 1 % on the day. The pair peaked at $61,670 before slipping back to the low-600s range, with volume just over 20k BTC.\n\n$ETH rallied to $1,715, gaining almost 2 % and touched $1,732 on the upside. It bounced between $1,648 and the high, trading roughly 234k ETH and moving over $395 M in quote volume.\n\n$BNB nudged up to $558.99, +1.9 % after testing $560.57 and finding support near $537. Volume sat around 90k BNB, pushing $49.6 M of quote flow.\n\nWatch the $BTC order-book depth as price hovers between the $60.5K-$61.5K corridor; any shift there could set the tone for the next session.",
     "postId": 391096069995377,
     "shareLink": "https://app.binance.com/uni-qr/cpos/391096069995377?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-22T14:25:47.838Z",
-    "theme": "leaders-laggards",
-    "text": "$NEAR surged 3.6% to $3.018, trading between $2.832 and $3.047 with $80.75 M volume. $SOXL jumped 4% to $33.88, swinging from $32.16 up to $34.28 on $25.52 M of trades. Meanwhile $XRP slipped 1.2% to $0.9208, hovering $0.9118-$0.9389 and pulling $80.05 M in volume. Leaders are pushing higher, laggard's just drifting down. Looks like a quiet swing today.",
-    "postId": 391030160327982,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/391030160327982?r=B492ZGBN&l=en"
   }
 ]
