@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-29T04:34:13.163Z",
+    "theme": "morning-brief",
+    "text": "$BTC slipped 1.12% to $59,350.48, trading between a high of $60,052.72 and a low of $58,934.56. Volume held around 8,827 BTC, worth roughly $524.7 M.\n\n$ETH fell 1.239% to $1,644.01, after peaking at $1,665.08 and bottoming at $1,634.62. It moved about 170,967 ETH, translating to $282 M in quote volume.\n\n$BNB dropped 0.764% to $551.07, with a swing from $555.69 down to $547.92. Around 76,625 BNB changed hands, about $42.2 M in total.\n\nAll three tickers showed modest pulls lower in the last 24 hours, staying inside tight ranges. Keep an eye on the next price bars for any breakout from those bands.",
+    "postId": 393362034916123,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393362034916123?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-11-28T22:42:36.570Z",
     "theme": "morning-brief",
     "text": "$BTC slipped to $59,366, down 0.57% in 24 h, after hitting a high of $60,266 and finding support near $58,935. $ETH fell 0.66% to $1,644, touching $1,673 on the upside before settling back at the low end of $1,635. $BNB barely budged, down 0.09% at $551.9, with a narrow swing between $547.9 and $557.2. Volume stayed healthy across the board, BTC around 9.5 k, ETH near 188 k, BNB close to 72 k. All three sat in tight ranges, so the next move will hinge on whether they break those recent highs or hold the lows. Just a flat-line day, nothing wild.",
@@ -201,12 +208,5 @@
     "text": "$ETH surged 3.9% to $1,684, hitting $1,716 high before easing back, while $UNI jumped 5.8% to $4.72, flashing $4.79 at its peak. On the flip side, $PEPE slipped 1.4% to $0.00000341, barely nudging above $0.00000351. Leaders grabbed the upside, laggards got knocked down; market's pulling ahead for the big-cap pair and the DeFi token, but the meme coin's losing steam.",
     "postId": 390789207294732,
     "shareLink": "https://app.binance.com/uni-qr/cpos/390789207294732?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-21T18:31:16.608Z",
-    "theme": "quiet-movers",
-    "text": "$SOXLBUSDT slipped about 2.3% to $32.72, its 24-hour swing was roughly 18%, a bit tighter than the usual 22% range, about a third less volatile than normal.\n\n$HYPEUSDT barely budged, down 0.6% to $60.98, and its daily range stayed right on its typical 9.8% level, essentially unchanged.\n\n$NVDABUSDT fell 3.7% to $130.58, with a 9.1% swing versus an 8.7% average, that's basically spot on its normal volatility.\n\nAll three moved within expected bounds; nothing wild on the board.",
-    "postId": 390736594910694,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/390736594910694?r=B492ZGBN&l=en"
   }
 ]
