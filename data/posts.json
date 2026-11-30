@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-30T05:03:52.658Z",
+    "theme": "relative-strength",
+    "text": "$BTC up 1.78% in the last 24 h, while the 20-coin basket nudged 1.50% higher. So BTC's still pulling the pack, just a hair ahead of the average alt.\n\n$ETH's price in BTC rose 0.47%, meaning ETH is gaining a bit of ground against Bitcoin. At 0.02783 BTC per $ETH, the pair's still low, but the uptick shows relative strength.\n\nOverall the top-traded alts are modestly outpacing BTC, but the lead's thin. Nothing wild, just a small spread between BTC and the rest.",
+    "postId": 393723218150745,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393723218150745?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-11-29T23:01:18.909Z",
     "theme": "relative-strength",
     "text": "$ETH slipped 0.505% against $BTC, so it's losing relative strength. $BTC itself dropped 0.034% in the last 24 h, barely moving. The 20-coin basket fell about 0.141%, meaning $BTC outperformed the average alt. ETH's pullback versus BTC is the biggest dip among the three, while the broader alt group lagged behind both. All three pairs are in the red, but $BTC held the edge. Nothing wild, just a modest slide across the board.",
@@ -201,12 +208,5 @@
     "text": "$SOXLBUSDT barely budged, its 24-hour swing was just 6.96% versus the usual 22.6%, that's about a third of its normal range. $XRP stayed tight too, moving only 2.92% when it normally sees around 6.4%, so it's roughly half as volatile as usual. $ZEC's day was a bit calmer, with a 6.09% range compared to an 11.8% average, putting it in the somewhat tighter camp. Nothing wild happened; just a calm day for these three.",
     "postId": 391147076537802,
     "shareLink": "https://app.binance.com/uni-qr/cpos/391147076537802?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-22T18:53:59.057Z",
-    "theme": "daily-recap",
-    "text": "$BTC held near $60,760, up about 1 % on the day. The pair peaked at $61,670 before slipping back to the low-600s range, with volume just over 20k BTC.\n\n$ETH rallied to $1,715, gaining almost 2 % and touched $1,732 on the upside. It bounced between $1,648 and the high, trading roughly 234k ETH and moving over $395 M in quote volume.\n\n$BNB nudged up to $558.99, +1.9 % after testing $560.57 and finding support near $537. Volume sat around 90k BNB, pushing $49.6 M of quote flow.\n\nWatch the $BTC order-book depth as price hovers between the $60.5K-$61.5K corridor; any shift there could set the tone for the next session.",
-    "postId": 391096069995377,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/391096069995377?r=B492ZGBN&l=en"
   }
 ]
