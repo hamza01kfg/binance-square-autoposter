@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-30T18:55:29.355Z",
+    "theme": "daily-recap",
+    "text": "$BTC slid to $58,361.93, down 3.8% on the day, after peaking at $60,722 and barely holding above $58,308. $ETH fell 2.5% to $1,631.15, with a high of $1,691.27 and a low just shy of $1,620. $BNB dropped 2.1% to $548.41, touching $561.25 earlier and finding support near $545.63. Volume was solid across the board, about 21.6k BTC, 319k ETH and 120k BNB traded.\n\nKeep an eye on the next $BTC price action around the $58,300-$58,600 zone; a break either way could set the tone for the next session.",
+    "postId": 393927594964819,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393927594964819?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-11-30T05:03:52.658Z",
     "theme": "relative-strength",
     "text": "$BTC up 1.78% in the last 24 h, while the 20-coin basket nudged 1.50% higher. So BTC's still pulling the pack, just a hair ahead of the average alt.\n\n$ETH's price in BTC rose 0.47%, meaning ETH is gaining a bit of ground against Bitcoin. At 0.02783 BTC per $ETH, the pair's still low, but the uptick shows relative strength.\n\nOverall the top-traded alts are modestly outpacing BTC, but the lead's thin. Nothing wild, just a small spread between BTC and the rest.",
@@ -201,12 +208,5 @@
     "text": "$BTC's up 3.05% to 61,121.61, hit a high of 61,959.93 and slid to a low of 58,768.51. Volume pushed past 21 k coins, quote volume over $1.27 B.\n\n$ETH rallied 3.75% and settled at 1,725.6 after peaking at 1,752.38, with a floor of 1,648.35. Traded about 250 k ETH, $427 M in quote.\n\n$BNB climbed 2.99% to 557.23, touched 563.9, then bounced off 536.85. Around 105 k BNB changed hands, $58.6 M quoted.\n\nWatch the $BTC 24-hour range, its swing of roughly $3.2 K could set the next support/resistance band.",
     "postId": 391240742278658,
     "shareLink": "https://app.binance.com/uni-qr/cpos/391240742278658?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-22T22:21:31.837Z",
-    "theme": "quiet-movers",
-    "text": "$SOXLBUSDT barely budged, its 24-hour swing was just 6.96% versus the usual 22.6%, that's about a third of its normal range. $XRP stayed tight too, moving only 2.92% when it normally sees around 6.4%, so it's roughly half as volatile as usual. $ZEC's day was a bit calmer, with a 6.09% range compared to an 11.8% average, putting it in the somewhat tighter camp. Nothing wild happened; just a calm day for these three.",
-    "postId": 391147076537802,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/391147076537802?r=B492ZGBN&l=en"
   }
 ]
