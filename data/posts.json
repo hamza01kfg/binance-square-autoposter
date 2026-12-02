@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-02T09:54:49.316Z",
+    "theme": "morning-brief",
+    "text": "$BTC slipped to $59,705, down 2.21% in 24h, bounced off a high of $61,500 but couldn't hold above $60K. The low hit $59,501, so the pair's been trading in a tight range lately.\n\n$ETH fell 2.17% to $1,668, after topping out at $1,726. It found support near $1,650 and stayed there for most of the session, trading flat on volume of roughly 278k.\n\n$BNB barely budged, off 0.06% at $564, with a high of $574 and a low of $557. Volume hovered around 149k, showing the token's still relatively calm.\n\nAll three are edging lower, but $BNB's movement is the smallest. Keep an eye on whether $BTC can break back above $60K and if $ETH stays above $1,650; otherwise it's just another quiet pullback.",
+    "postId": 394502509324583,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394502509324583?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-02T01:56:57.244Z",
     "theme": "relative-strength",
     "text": "$ETH slipped 0.36% against $BTC, so it's losing a bit of relative strength. Meanwhile $BTC nudged up 0.41% in USD terms. The 20-coin basket of top alts rallied 1.29%, outpacing BTC's modest gain. ETH's dip versus BTC and the alt-basket's edge over BTC are the only moves worth noting. Nothing wild, just a small shift in the hierarchy.",
@@ -201,12 +208,5 @@
     "text": "$SOXSB surged 22.9% to $61.09, trading between $47.38 and $63.92 with over $24 M in volume. $MMT also jumped, up 18.9% to $0.2295, its range $0.1861-$0.2749 and $21 M volume. Meanwhile $ZEC slid 14.9% to $711.64, swinging from $704.88 up to $836.69 and crushing $148 M of volume. Leaders are blasting higher, laggards are pulling back hard. Nothing wild, just a clear split in the last day.",
     "postId": 391782198765931,
     "shareLink": "https://app.binance.com/uni-qr/cpos/391782198765931?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-24T07:33:34.368Z",
-    "theme": "daily-recap",
-    "text": "$BTC slipped to $60,473, down 1.65% on the day, after peaking at $64,603 and hitting a low of $59,455. Volume held around 28.4 k BTC, pushing quote volume past $1.76 B.\n\n$ETH fell 1.6% to $1,697, with the high at $1,845 and the floor at $1,669. Trade flow stayed solid, about 457 k ETH changing hands and $800 M in quote volume.\n\n$BNB edged lower, closing at $552.6, a 0.8% dip. The token bounced between $544.7 and $587.4, moving roughly 160 k BNB for $90 M in quote volume.\n\nWatch the $BTC 24-hour range break: if it squeezes back toward the $64 k high, volatility could spike again.",
-    "postId": 391636640854438,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/391636640854438?r=B492ZGBN&l=en"
   }
 ]
