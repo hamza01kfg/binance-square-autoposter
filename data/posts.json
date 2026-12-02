@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-02T01:56:57.244Z",
+    "theme": "relative-strength",
+    "text": "$ETH slipped 0.36% against $BTC, so it's losing a bit of relative strength. Meanwhile $BTC nudged up 0.41% in USD terms. The 20-coin basket of top alts rallied 1.29%, outpacing BTC's modest gain. ETH's dip versus BTC and the alt-basket's edge over BTC are the only moves worth noting. Nothing wild, just a small shift in the hierarchy.",
+    "postId": 394385068443368,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394385068443368?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-01T12:59:11.150Z",
     "theme": "breakout-watch",
     "text": "$NEAR surged to $3.264, up about 9%, and its 24-hour swing hit 13.66%, roughly twice the range it usually sees.\n\nNVDAB ticked up 7.4% to $159.21, carving out a 9.04% band today, that's noticeably wider than its typical 5.96% window.\n\nHYPE jumped 8% to $70.43, moving inside a 10.66% range, again well above its normal 7.51% spread.\n\nAll three tokens ripped through their usual daily limits, giving the market a lively little burst.",
@@ -201,12 +208,5 @@
     "text": "$BTC slipped to $60,473, down 1.65% on the day, after peaking at $64,603 and hitting a low of $59,455. Volume held around 28.4 k BTC, pushing quote volume past $1.76 B.\n\n$ETH fell 1.6% to $1,697, with the high at $1,845 and the floor at $1,669. Trade flow stayed solid, about 457 k ETH changing hands and $800 M in quote volume.\n\n$BNB edged lower, closing at $552.6, a 0.8% dip. The token bounced between $544.7 and $587.4, moving roughly 160 k BNB for $90 M in quote volume.\n\nWatch the $BTC 24-hour range break: if it squeezes back toward the $64 k high, volatility could spike again.",
     "postId": 391636640854438,
     "shareLink": "https://app.binance.com/uni-qr/cpos/391636640854438?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-24T03:12:14.565Z",
-    "theme": "morning-brief",
-    "text": "$BTC slid to $59,979.61, down 1.739% in 24h. It peaked at $64,603.12 but couldn't hold, finding a floor near $59,574.43. Volume sat around 28.7k with $1.78 B traded.\n\n$ETH dropped to $1,682.86, a 2.063% pullback. The high hit $1,845.07, low stuck at $1,669.0. Roughly 464.8k ETH changed hands, moving $814.6 M.\n\n$BNB nudged lower to $549.19, off 1.381%. Max was $587.36, min $544.65. It saw 172.5k coins swapping, $97.4 M in quote volume.\n\nAll three sat under their recent highs, showing a broad dip across the board. Keep an eye on whether any breaks back above those peaks happen soon.",
-    "postId": 391572416282082,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/391572416282082?r=B492ZGBN&l=en"
   }
 ]
