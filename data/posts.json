@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-02T19:07:44.324Z",
+    "theme": "morning-brief",
+    "text": "$BTC slipped to $59,583.79, down 1.98% in 24 h, after hitting a high of $60,894.86 and testing a low of $59,224.27. Volume sat around 17,944 BTC, pushing quote volume past $1.07 B.\n\n$ETH nudged lower to $1,670.02, a 1.28% drop, with the day's range from $1,650 to $1,698.48. It moved about 259k ETH, generating roughly $433 M in quote volume.\n\n$BNB was flat, ending at $564.21, up a hair 0.01% after swinging between $559.45 and $574.35. Trade flow hit 139,678 BNB, translating to $79 M quoted.\n\nAll three sat near their day-highs, so watch whether any break below the lows holds any weight. No wild swings, just a steady creep.",
+    "postId": 394638394239432,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394638394239432?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-02T14:21:32.496Z",
     "theme": "morning-brief",
     "text": "$BTC slipped to $59,434, down 1.88% in 24 h, hitting a low of $59,232 after peaking at $61,317. $ETH fell a bit harder, 2.13% to $1,663, with the floor at $1,650 and the ceiling at $1,719. $BNB barely budged, up 0.13% to $561, trading between $557 and $574. Volume was solid on $BTC (19.5 k) and $ETH (275 k), while $BNB moved around 143 k. Watch the next swing around the recent highs; if price cracks $59 k for $BTC or $1,650 for $ETH, the downside could keep ticking. BNB's tight range suggests it'll stay near $560 for now.",
@@ -201,12 +208,5 @@
     "text": "$ETH's been way tighter than usual, swinging only about 3.45% in 24 h versus its typical 7.02%, that's roughly a third of the normal swing. $BNB also stayed restrained, moving just 3.47% today while it normally ranges around 5.67%, so it's a bit tighter than the norm. $BTC wasn't far off either, with a 3.97% daily range against its usual 6.08%, a modestly narrower band. All three were down a couple of percent, but the price action was noticeably more confined. Nothing wild, just a calm day on the charts.",
     "postId": 391898145676352,
     "shareLink": "https://app.binance.com/uni-qr/cpos/391898145676352?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-24T21:48:03.207Z",
-    "theme": "daily-recap",
-    "text": "$BTC slipped to $59,918, down 1.9% after hitting a high of $61,682 and a low of $59,260. Volume hovered around 19.9k BTC.\n\n$ETH fell 1.9% to $1,681.86, sliding from a peak of $1,724.83 down to $1,664.18. Roughly 321k ETH changed hands.\n\n$BNB dropped 1.3% to $549.70, after peaking at $562.19 and testing $543.26. About 93.7k BNB traded.\n\nWatch the $BTC 24-hour range, if it breaks back above $61k it could set the tone for the next session.",
-    "postId": 391846638024183,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/391846638024183?r=B492ZGBN&l=en"
   }
 ]
