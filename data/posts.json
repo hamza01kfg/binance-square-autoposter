@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-04T14:38:23.901Z",
+    "theme": "daily-recap",
+    "text": "$BTC fell to $51,587.96, down 3.84% with a low of $50,100 and a high of $55,059.75. Volume pushed past 98 k coins, $5.14 bn in quote.\n\n$ETH slipped a touch, ending at $1,572.79, a 0.73% drop. It traded between $1,534.68 and $1,665, moving 872 k units for $1.39 bn in quote.\n\n$BNB took the biggest hit, closing at $505.31, off 3.02%. The pair bounced between $494.10 and $529.18, 314 k coins changing hands for $160.8 m.\n\nWatch the $BTC price action around the $50k support level, a break below could test the next low, while a hold might set up a bounce.",
+    "postId": 395279989977338,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/395279989977338?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-04T12:00:07.516Z",
     "theme": "morning-brief",
     "text": "$BTC fell 2.66% to $51,118, wobbling between a high of $55,059 and a low of $50,100. Volume stayed solid at 115k BTC, total quote about $6.03 B.\n\n$ETH rose 2.97% to $1,567, after testing $1,665 earlier and finding support near $1,480. Over a million ETH traded, pushing quote volume past $1.58 B.\n\n$BNB slipped 2.11% to $500.26, down from a peak of $529.18 and barely above the $494 floor. Roughly 377k BNB moved, generating $192 M in quote volume.\n\nAll three showed clear swing ranges in the last 24 h; keep an eye on whether they respect those highs and lows as the day rolls on.",
@@ -201,12 +208,5 @@
     "text": "$BTC surged to $60,512, up 3.95% in 24h, hitting a high of $61,622 before easing to a low of $58,103. Volume sat around 21,268 BTC, pushing quote volume past $1.28 B.\n\n$ETH nudged up 3.47% to $1,690, with the range swinging between $1,630 and $1,730. Trade flow was hefty, about 303,722 ETH and $513 M in quote volume.\n\n$BNB climbed 2.94% to $551, sitting near the top of its $534-$563 band. It moved roughly 106,258 BNB, generating $58.8 M in quote volume.\n\nAll three broke higher bars but stayed inside their day ranges. Watch how the next resistance levels hold once the 24h window closes.",
     "postId": 392479511545023,
     "shareLink": "https://app.binance.com/uni-qr/cpos/392479511545023?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-26T05:55:23.745Z",
-    "theme": "quiet-movers",
-    "text": "$NVDABUSDT is about a third tighter than its usual daily swing, trading around $150.83 with a -0.8% move. $ETH stayed close to its normal range, up 2.2% to $1,696.1 and a 7.1% 24-hour swing that's right in line with its week-average. $PEPEUSDT barely budged, hovering at $0.00000356, up 1.7% and showing a 9.8% range that matches its typical volatility. Nothing wild, just a tighter-than-usual day for NVDABUSDT and the rest moving as expected.",
-    "postId": 392320301685345,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/392320301685345?r=B492ZGBN&l=en"
   }
 ]
