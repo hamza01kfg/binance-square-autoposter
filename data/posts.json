@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-04T12:00:07.516Z",
+    "theme": "morning-brief",
+    "text": "$BTC fell 2.66% to $51,118, wobbling between a high of $55,059 and a low of $50,100. Volume stayed solid at 115k BTC, total quote about $6.03 B.\n\n$ETH rose 2.97% to $1,567, after testing $1,665 earlier and finding support near $1,480. Over a million ETH traded, pushing quote volume past $1.58 B.\n\n$BNB slipped 2.11% to $500.26, down from a peak of $529.18 and barely above the $494 floor. Roughly 377k BNB moved, generating $192 M in quote volume.\n\nAll three showed clear swing ranges in the last 24 h; keep an eye on whether they respect those highs and lows as the day rolls on.",
+    "postId": 395241092668259,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/395241092668259?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-03T22:46:39.556Z",
     "theme": "tokenized-stocks",
     "text": "$SNDKB spiked to 106.05 USDT, up 19.48% on the day, after bouncing off a low of 87.59 and hitting 107.66. Volume's sitting around 15.2 million USDT, so the move's got real depth.\n\nMicron's bStock ($MUB) is cruising at 770.6 USDT, up 7.51% since open. It's been trading in a tight band, high 774.55, low 708.78, and has pulled in about 17.2 million USDT of trades.\n\nNvidia's token ($NVDAB) barely budged, closing at 150.99 USDT, down 0.26% with a range of 145.33-153.15. Still, 57.7 million USDT swapped hands, showing the 24/7 market stays busy even when price is flat.",
@@ -201,12 +208,5 @@
     "text": "$NVDABUSDT is about a third tighter than its usual daily swing, trading around $150.83 with a -0.8% move. $ETH stayed close to its normal range, up 2.2% to $1,696.1 and a 7.1% 24-hour swing that's right in line with its week-average. $PEPEUSDT barely budged, hovering at $0.00000356, up 1.7% and showing a 9.8% range that matches its typical volatility. Nothing wild, just a tighter-than-usual day for NVDABUSDT and the rest moving as expected.",
     "postId": 392320301685345,
     "shareLink": "https://app.binance.com/uni-qr/cpos/392320301685345?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-26T00:52:13.470Z",
-    "theme": "leaders-laggards",
-    "text": "$MMT surged 44.9% to $0.32, hitting a high of $0.3281 and trading $23.4 M in volume. $NEAR nudged up 6.7% to $3.06, peaked at $3.138 with $76.9 M flowing through. Meanwhile $TRX slipped 1.4% to $0.3037, barely breaching $0.3093 and moving $26.7 M. Leaders are blasting ahead, laggards are just edging down. Nothing wild, just a clear split between the few rockets and the modest drags.",
-    "postId": 392245794247389,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/392245794247389?r=B492ZGBN&l=en"
   }
 ]
