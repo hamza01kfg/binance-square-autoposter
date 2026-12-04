@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-04T23:42:07.774Z",
+    "theme": "daily-recap",
+    "text": "$BTC fell to $45,728, down 13.75% in 24 h, after hitting a high of $53,637 and a low near $42,000. Volume pushed past 123 k BTC, with about $6.1 bn traded.\n\n$ETH slipped to $1,424, a 12.17% drop, after rallying up to $1,627 and bottoming around $1,300. Over 1.27 m ETH changed hands, roughly $1.9 bn in quote volume.\n\n$BNB slid further, landing at $432.79, down 16.9% from its peak of $526.71, and barely touching $398.65. Around 541 k BNB were exchanged, totaling $254 m.\n\nWatch the next 4-hour candle on $BTC; any bounce or break below $42 k could set the tone for the rest of the week.",
+    "postId": 395413617375634,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/395413617375634?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-04T20:10:22.673Z",
     "theme": "relative-strength",
     "text": "$ETH is gaining ground on $BTC, up 4.298% in the ETH/BTC pair. Meanwhile $BTC slid 6.794% over 24 h, while the 20-coin basket only fell 5.994%. So BTC's underperforming the basket, but ETH's relative strength against BTC is solid. Overall it's a rough day for the top dogs, with alt-coins holding a tiny edge. Nothing wild, just the usual shuffle.",
@@ -201,12 +208,5 @@
     "text": "$BTC's at $60,690, up 0.355% in 24h. It bounced off the low of $59,915, nudged a fresh high near $61,126 before settling near the current level. Volume's around 15.2k BTC, translating to roughly $924.6 M in quote volume.\n\n$ETH sits at $1,700.75, up 0.339%. The pair swung between $1,667.94 and $1,711.68, with hefty activity, about 201.6k ETH traded, about $341.8 M in quote volume.\n\n$BNB's trading at $555.89, a modest 0.171% gain. It ranged from $544.61 to $561.36, moving 84.2k BNB and $46.7 M in quote volume.\n\nAll three nudged higher, staying within tight ranges. Keep an eye on whether the next bar can push past today's highs; otherwise they might just drift around these levels.",
     "postId": 392601167334477,
     "shareLink": "https://app.binance.com/uni-qr/cpos/392601167334477?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-26T20:46:54.964Z",
-    "theme": "leaders-laggards",
-    "text": "$INIT surged 67.3% to $0.143, hitting a high of $0.1488 while volume topped $22.5 M. Meanwhile $MMT slumped 33.3% to $0.2055, its low at $0.1831 and $34 M traded. $ZEC also fell, down 5.2% to $717.66, trading between $662.62 and $789 with almost $192 M in volume. One pair rockets, the other two tumble, just the way crypto rolls.",
-    "postId": 392539401669093,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/392539401669093?r=B492ZGBN&l=en"
   }
 ]
