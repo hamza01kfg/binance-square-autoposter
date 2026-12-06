@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-06T04:49:31.956Z",
+    "theme": "quiet-movers",
+    "text": "$XRP's 24-hour swing was about 8.7%, just a hair below its week-average of 9.3%, basically a normal day. $BTC slipped 0.35% and moved within a 10.4% range, pretty much in line with its typical 10.1% daily window. $ZEC dropped 0.7% and saw a 15.4% spread, almost identical to its 15.1% average. Nothing wild, just the usual rhythm for these three.",
+    "postId": 395843059064251,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/395843059064251?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-05T22:58:28.314Z",
     "theme": "relative-strength",
     "text": "$ETH is up 1.05% against $BTC, so it's actually gaining ground while $BTC slid 6.25% in the last 24 hours. Meanwhile the 20-coin basket of top alts is up about 5.68%, meaning the average alt is out-performing $BTC nicely. $ETH's edge over $BTC and the alt rally both point to $BTC lagging the rest of the market. Nothing crazy, just $BTC getting left behind while $ETH and the alt pack take the lead.",
@@ -201,12 +208,5 @@
     "text": "$NVDAB slipped to 148.7 USDT, down 4.85% from the session high of 157.22 USDT. Volume sat near 39 million USDT, so the pullback was well-filled even though the market was asleep.\n\nTesla's tokenized stock $TSLAB nudged up to 398.96 USDT, a 2.303% gain after touching 401.98 USDT earlier. Only about 1.56 million USDT traded, but the move kept rolling through the night.\n\nCerebras $CBRSB lingered at 93.3 USDT, off 1.965% with a high of 95.7 USDT and a low of 88.44 USDT. Roughly 0.44 million USDT changed hands, showing the token's typical 24/7 flow.\n\nAll three bStocks kept moving while the traditional exchanges were closed, just another round of round-the-clock action.",
     "postId": 393021586525621,
     "shareLink": "https://app.binance.com/uni-qr/cpos/393021586525621?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-28T00:24:28.389Z",
-    "theme": "leaders-laggards",
-    "text": "$PORTAL surged 226% to $0.041, volume spiking past 64 M USDT, the wildest jump in the basket. $ETH slipped 1.6% to $1,664, still holding above $1,600 despite a high of $1,755. Meanwhile $SOXSB dropped 9.2% to $54.3, trading near its low of $51 after hitting $62.3 earlier. One token's rocket, two's grind; the 24-hour spread says it's a mixed bag.",
-    "postId": 392946762898661,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/392946762898661?r=B492ZGBN&l=en"
   }
 ]
