@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-06T15:29:50.484Z",
+    "theme": "tokenized-stocks",
+    "text": "$NVDAB jumped to 140.53 USDT, up 6.414% on the session, after hitting a high of 142.68 and a low of 131.42. Volume's sitting around 36.68 M USDT, so the move stayed well-filled even as the NYSE was closed.\n\nTesla's tokenized bStock $TSLAB is cruising at 414.84 USDT, modestly +2.117% after a tight range between 404.11 and 415.87. Only about 0.86 M USDT traded, but the price held steady through the night.\n\nThe S&P 500 ETF token $SPYB is barely budging, 731.79 USDT with a 0.9% rise. It nudged between 723.36 and 732.47, volume just 0.22 M USDT. All three keep rolling 24/7, no pause for market close.",
+    "postId": 396000421363479,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/396000421363479?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-06T04:49:31.956Z",
     "theme": "quiet-movers",
     "text": "$XRP's 24-hour swing was about 8.7%, just a hair below its week-average of 9.3%, basically a normal day. $BTC slipped 0.35% and moved within a 10.4% range, pretty much in line with its typical 10.1% daily window. $ZEC dropped 0.7% and saw a 15.4% spread, almost identical to its 15.1% average. Nothing wild, just the usual rhythm for these three.",
@@ -201,12 +208,5 @@
     "text": "$BNB slipped to $552.19, its 24-hour swing only 1.74% versus a typical 5.15%, that's about a third tighter than usual.\n\n$XRP barely budged at $0.9417, moving just 2.44% in the day while it normally swings around 6.36%, so it's roughly 60% tighter.\n\n$NEAR sat at $2.967, the range narrowed to 4.28% compared with its usual 9.43%, making the daily move less than half of what you'd expect.\n\nAll three are sitting in a much tighter band today. No big moves, just a calm day across the board.",
     "postId": 393167327091175,
     "shareLink": "https://app.binance.com/uni-qr/cpos/393167327091175?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-28T05:28:55.852Z",
-    "theme": "tokenized-stocks",
-    "text": "$NVDAB slipped to 148.7 USDT, down 4.85% from the session high of 157.22 USDT. Volume sat near 39 million USDT, so the pullback was well-filled even though the market was asleep.\n\nTesla's tokenized stock $TSLAB nudged up to 398.96 USDT, a 2.303% gain after touching 401.98 USDT earlier. Only about 1.56 million USDT traded, but the move kept rolling through the night.\n\nCerebras $CBRSB lingered at 93.3 USDT, off 1.965% with a high of 95.7 USDT and a low of 88.44 USDT. Roughly 0.44 million USDT changed hands, showing the token's typical 24/7 flow.\n\nAll three bStocks kept moving while the traditional exchanges were closed, just another round of round-the-clock action.",
-    "postId": 393021586525621,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/393021586525621?r=B492ZGBN&l=en"
   }
 ]
