@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-07T05:08:53.275Z",
+    "theme": "breakout-watch",
+    "text": "$STRK is swinging hard, its 24-hour range hit about 36 % versus a typical 28 %, so it's moving roughly 1.3 times its usual daily swing. $PEPE nudged up a bit, 16 % range versus the usual 14 %, that's just a touch wider than normal. $BTC stayed pretty tame; its range was under 9 % while the average sits around 11 %, meaning it didn't even hit its usual spread. Nothing wild beyond $STRK's extra bounce.",
+    "postId": 396201710210328,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/396201710210328?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-06T23:07:32.366Z",
     "theme": "relative-strength",
     "text": "$BTC up 7.48% in 24h, beating the basket's 3.89% gain. $ETH's price in BTC rose 0.98%, so it's pulling a bit of ground on $BTC. Overall, the top-20 alts are ahead of $BTC, but not by much, just under 4% versus $BTC's 7.48% jump. Nothing wild, just $BTC leading the pack while $ETH nudges closer.",
@@ -201,12 +208,5 @@
     "text": "$BTC slipped 1.12% to $59,350.48, trading between a high of $60,052.72 and a low of $58,934.56. Volume held around 8,827 BTC, worth roughly $524.7 M.\n\n$ETH fell 1.239% to $1,644.01, after peaking at $1,665.08 and bottoming at $1,634.62. It moved about 170,967 ETH, translating to $282 M in quote volume.\n\n$BNB dropped 0.764% to $551.07, with a swing from $555.69 down to $547.92. Around 76,625 BNB changed hands, about $42.2 M in total.\n\nAll three tickers showed modest pulls lower in the last 24 hours, staying inside tight ranges. Keep an eye on the next price bars for any breakout from those bands.",
     "postId": 393362034916123,
     "shareLink": "https://app.binance.com/uni-qr/cpos/393362034916123?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-28T22:42:36.570Z",
-    "theme": "morning-brief",
-    "text": "$BTC slipped to $59,366, down 0.57% in 24 h, after hitting a high of $60,266 and finding support near $58,935. $ETH fell 0.66% to $1,644, touching $1,673 on the upside before settling back at the low end of $1,635. $BNB barely budged, down 0.09% at $551.9, with a narrow swing between $547.9 and $557.2. Volume stayed healthy across the board, BTC around 9.5 k, ETH near 188 k, BNB close to 72 k. All three sat in tight ranges, so the next move will hinge on whether they break those recent highs or hold the lows. Just a flat-line day, nothing wild.",
-    "postId": 393275623235180,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/393275623235180?r=B492ZGBN&l=en"
   }
 ]
