@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-08T08:59:14.358Z",
+    "theme": "morning-brief",
+    "text": "$BTC's at $47,784, down 1.66% in 24h, fell from a high of $48,766 to a low of $46,067. Volume sat around 38k BTC, $1.8 B traded.\n\n$ETH slipped 3.82% to $1,446, hit $1,518 max, bottomed near $1,424. Roughly 478k ETH moved, $697 M in quote volume.\n\n$BNB dropped 3.58% to $450.74, topped out at $468.8, dipped to $444.18. Traded about 195k BNB, $87.9 M worth.\n\nAll three slid hard today; watch if any finds support near yesterday's lows.",
+    "postId": 396612215775980,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/396612215775980?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-08T05:34:40.909Z",
     "theme": "relative-strength",
     "text": "$ETH slipped 1.96% against $BTC, so it's losing ground in the pair. Meanwhile $BTC dropped 0.98% in USD terms, but that's a smaller dip than the 20-coin basket's 1.33% average loss. In other words, Bitcoin's out-performed the top alts today. ETH's relative weakness and BTC's slight edge paint a quiet, down-trend across the board. Nothing wild, just a modest pullback for the major players.",
@@ -201,12 +208,5 @@
     "text": "$BTC up 1.78% in the last 24 h, while the 20-coin basket nudged 1.50% higher. So BTC's still pulling the pack, just a hair ahead of the average alt.\n\n$ETH's price in BTC rose 0.47%, meaning ETH is gaining a bit of ground against Bitcoin. At 0.02783 BTC per $ETH, the pair's still low, but the uptick shows relative strength.\n\nOverall the top-traded alts are modestly outpacing BTC, but the lead's thin. Nothing wild, just a small spread between BTC and the rest.",
     "postId": 393723218150745,
     "shareLink": "https://app.binance.com/uni-qr/cpos/393723218150745?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-29T23:01:18.909Z",
-    "theme": "relative-strength",
-    "text": "$ETH slipped 0.505% against $BTC, so it's losing relative strength. $BTC itself dropped 0.034% in the last 24 h, barely moving. The 20-coin basket fell about 0.141%, meaning $BTC outperformed the average alt. ETH's pullback versus BTC is the biggest dip among the three, while the broader alt group lagged behind both. All three pairs are in the red, but $BTC held the edge. Nothing wild, just a modest slide across the board.",
-    "postId": 393634114850017,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/393634114850017?r=B492ZGBN&l=en"
   }
 ]
