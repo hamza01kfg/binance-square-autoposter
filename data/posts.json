@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-08T18:01:16.326Z",
+    "theme": "morning-brief",
+    "text": "$BTC slipped to $46,926, down about 1% in 24 h, after peaking near $48,267. The low hit $46,191, so the pair's been bouncing between those extremes all day.\n\n$ETH fell a bit sharper, around 1.7% to $1,427. It hit a high of $1,476 and a floor of $1,407, trading tighter than BTC but still on the downside.\n\n$BNB dropped 1.6% to $443.6, with the range capping at $456.9 and bottoming at $436.8. Volume stayed solid, over 160 k coins changing hands.\n\nAll three are under pressure, hovering near their daily lows. Watch if any break back above the highs; otherwise expect a flat to lower drift.",
+    "postId": 396745425815140,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/396745425815140?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-08T08:59:14.358Z",
     "theme": "morning-brief",
     "text": "$BTC's at $47,784, down 1.66% in 24h, fell from a high of $48,766 to a low of $46,067. Volume sat around 38k BTC, $1.8 B traded.\n\n$ETH slipped 3.82% to $1,446, hit $1,518 max, bottomed near $1,424. Roughly 478k ETH moved, $697 M in quote volume.\n\n$BNB dropped 3.58% to $450.74, topped out at $468.8, dipped to $444.18. Traded about 195k BNB, $87.9 M worth.\n\nAll three slid hard today; watch if any finds support near yesterday's lows.",
@@ -201,12 +208,5 @@
     "text": "$BTC slid to $58,361.93, down 3.8% on the day, after peaking at $60,722 and barely holding above $58,308. $ETH fell 2.5% to $1,631.15, with a high of $1,691.27 and a low just shy of $1,620. $BNB dropped 2.1% to $548.41, touching $561.25 earlier and finding support near $545.63. Volume was solid across the board, about 21.6k BTC, 319k ETH and 120k BNB traded.\n\nKeep an eye on the next $BTC price action around the $58,300-$58,600 zone; a break either way could set the tone for the next session.",
     "postId": 393927594964819,
     "shareLink": "https://app.binance.com/uni-qr/cpos/393927594964819?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-30T05:03:52.658Z",
-    "theme": "relative-strength",
-    "text": "$BTC up 1.78% in the last 24 h, while the 20-coin basket nudged 1.50% higher. So BTC's still pulling the pack, just a hair ahead of the average alt.\n\n$ETH's price in BTC rose 0.47%, meaning ETH is gaining a bit of ground against Bitcoin. At 0.02783 BTC per $ETH, the pair's still low, but the uptick shows relative strength.\n\nOverall the top-traded alts are modestly outpacing BTC, but the lead's thin. Nothing wild, just a small spread between BTC and the rest.",
-    "postId": 393723218150745,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/393723218150745?r=B492ZGBN&l=en"
   }
 ]
