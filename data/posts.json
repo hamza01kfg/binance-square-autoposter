@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-08T05:34:40.909Z",
+    "theme": "relative-strength",
+    "text": "$ETH slipped 1.96% against $BTC, so it's losing ground in the pair. Meanwhile $BTC dropped 0.98% in USD terms, but that's a smaller dip than the 20-coin basket's 1.33% average loss. In other words, Bitcoin's out-performed the top alts today. ETH's relative weakness and BTC's slight edge paint a quiet, down-trend across the board. Nothing wild, just a modest pullback for the major players.",
+    "postId": 396561943721278,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/396561943721278?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-08T01:02:45.739Z",
     "theme": "relative-strength",
     "text": "$ETH is down 1.355% against $BTC, so it's losing ground in the pair. Meanwhile $BTC rallied 1.717% over the last 24 hours. The 20-coin basket of top alts slipped about 1.457%, meaning Bitcoin's outpaced the average alt set. ETH's relative weakness and BTC's edge over the alt crowd are the headline moves. Nothing wild, just a clear tilt toward the king.",
@@ -201,12 +208,5 @@
     "text": "$ETH slipped 0.505% against $BTC, so it's losing relative strength. $BTC itself dropped 0.034% in the last 24 h, barely moving. The 20-coin basket fell about 0.141%, meaning $BTC outperformed the average alt. ETH's pullback versus BTC is the biggest dip among the three, while the broader alt group lagged behind both. All three pairs are in the red, but $BTC held the edge. Nothing wild, just a modest slide across the board.",
     "postId": 393634114850017,
     "shareLink": "https://app.binance.com/uni-qr/cpos/393634114850017?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-11-29T19:46:36.350Z",
-    "theme": "daily-recap",
-    "text": "$BTC surged to $60,415, up 1.8% and tested $61K before easing back to the low-$58K range. Volume hit ~15.0k, pushing quote volume past $890 M.\n\n$ETH edged higher to $1,667, a 1.3% gain, flirting with the $1,681 high while staying above $1,603. Trade flow was solid, ~201.7k coins moving, $331 M on the books.\n\n$BNB climbed to $558, up 1.3% from $540, brushing its $562 peak. Around 100.8k BNB changed hands, generating $55.6 M in quote volume.\n\nWatch the $BTC low-$58K support; if it holds, the next bounce could test the $60.5K-$61K corridor again.",
-    "postId": 393586262970196,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/393586262970196?r=B492ZGBN&l=en"
   }
 ]
