@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-09T02:22:59.085Z",
+    "theme": "tokenized-stocks",
+    "text": "$SPYB barely budged, up 0.072% to 722.2 USDT, trading between 719.94 USDT low and 725.98 USDT high with about 376k USDT changing hands.\n\nSandisk's token $SNDKB took a sharper dip, down 3.906% to 88.08 USDT; it's been swinging from a 94.19 USDT high to a 86.08 USDT low, and the 24/7 market pushed nearly 10 M USDT through its hands.\n\nCerebras $CBRSB is also on the downside, sliding 4.598% to 95.24 USDT, range-bound between 94.75 USDT and 102.02 USDT, with roughly 1.08 M USDT volume.\n\nAll three bStocks are moving around the clock, so the numbers keep shifting even when the NYSE is closed. Nothing wild, just the usual after-hours flow.",
+    "postId": 396868726681543,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/396868726681543?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-08T22:53:53.807Z",
     "theme": "morning-brief",
     "text": "$BTC slipped to $47,499.97, down 0.82% in 24 h, after hitting a high of $48,168 and a low of $46,191.05. Volume sat around 26,652 BTC, with about $1.26 B traded.\n\n$ETH fell 1.57% to $1,434.17, after ranging between $1,467.2 and $1,407. Volume was hefty, roughly 376,152 ETH, translating to $540.9 M.\n\n$BNB dropped 0.78% to $448.33, touching $454.88 on the upside and $436.75 on the downside. Trade flow hit 152,749 BNB, about $68.4 M in quote volume.\n\nAll three tokens showed modest declines and stayed within tight bands. Nothing wild, just a steady pullback across the board.",
@@ -201,12 +208,5 @@
     "text": "$BTC held near $60.6K, up 1.36% on the day, peaked at $60,760 before easing to $57,873 low. Volume pushed past 26 k BTC, total quote flow ≈$1.57 B.\n\n$ETH jumped 2.07% to $1,700.46, hit $1,709.06 high, slipped to $1,618.21 low. Heavy hands moved ~438 k ETH, quote volume ≈$727 M.\n\n$BNB rose 1.44% to $562.62, topped out at $566.17, dipped to $544.50. Around 141 k BNB traded, generating about $78.5 M in quote volume.\n\nWatch the $BTC intraday range, the 3-point swing between $57.9K and $60.8K could test support if price nudges lower.",
     "postId": 394114021541238,
     "shareLink": "https://app.binance.com/uni-qr/cpos/394114021541238?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-01T00:47:09.694Z",
-    "theme": "leaders-laggards",
-    "text": "$EUL surged 41.1% to $1.20, hitting a high of $1.60 while volume swelled past 36 M. $ZEC also jumped, up 9% to $830 and trading over 188 M in quote volume. Meanwhile $BTC slipped 1.1% to $59,416, its low sitting at $57,873 and a hefty 1.35 B volume. The market's pulling ahead on the alt side while the king coin's just drifting lower.",
-    "postId": 394014022019450,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/394014022019450?r=B492ZGBN&l=en"
   }
 ]
