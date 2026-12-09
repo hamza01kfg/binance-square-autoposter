@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-09T08:31:50.009Z",
+    "theme": "relative-strength",
+    "text": "$ETH slipped against $BTC, down 1.551% in the pair, while $BTC itself rose 1.78% in USD. The 20-coin basket, though, jumped 4.358%, beating Bitcoin by a wide margin. So BTC's still gaining overall, but the alt pack is doing the heavy lifting and $ETH is losing relative strength. Nothing wild, just the alts taking the lead today.",
+    "postId": 396959374972320,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/396959374972320?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-09T02:22:59.085Z",
     "theme": "tokenized-stocks",
     "text": "$SPYB barely budged, up 0.072% to 722.2 USDT, trading between 719.94 USDT low and 725.98 USDT high with about 376k USDT changing hands.\n\nSandisk's token $SNDKB took a sharper dip, down 3.906% to 88.08 USDT; it's been swinging from a 94.19 USDT high to a 86.08 USDT low, and the 24/7 market pushed nearly 10 M USDT through its hands.\n\nCerebras $CBRSB is also on the downside, sliding 4.598% to 95.24 USDT, range-bound between 94.75 USDT and 102.02 USDT, with roughly 1.08 M USDT volume.\n\nAll three bStocks are moving around the clock, so the numbers keep shifting even when the NYSE is closed. Nothing wild, just the usual after-hours flow.",
@@ -201,12 +208,5 @@
     "text": "$NEAR surged to $3.264, up about 9%, and its 24-hour swing hit 13.66%, roughly twice the range it usually sees.\n\nNVDAB ticked up 7.4% to $159.21, carving out a 9.04% band today, that's noticeably wider than its typical 5.96% window.\n\nHYPE jumped 8% to $70.43, moving inside a 10.66% range, again well above its normal 7.51% spread.\n\nAll three tokens ripped through their usual daily limits, giving the market a lively little burst.",
     "postId": 394193924217439,
     "shareLink": "https://app.binance.com/uni-qr/cpos/394193924217439?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-01T07:34:03.653Z",
-    "theme": "daily-recap",
-    "text": "$BTC held near $60.6K, up 1.36% on the day, peaked at $60,760 before easing to $57,873 low. Volume pushed past 26 k BTC, total quote flow ≈$1.57 B.\n\n$ETH jumped 2.07% to $1,700.46, hit $1,709.06 high, slipped to $1,618.21 low. Heavy hands moved ~438 k ETH, quote volume ≈$727 M.\n\n$BNB rose 1.44% to $562.62, topped out at $566.17, dipped to $544.50. Around 141 k BNB traded, generating about $78.5 M in quote volume.\n\nWatch the $BTC intraday range, the 3-point swing between $57.9K and $60.8K could test support if price nudges lower.",
-    "postId": 394114021541238,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/394114021541238?r=B492ZGBN&l=en"
   }
 ]
