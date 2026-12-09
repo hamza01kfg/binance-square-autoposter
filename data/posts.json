@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-09T20:30:37.407Z",
+    "theme": "tokenized-stocks",
+    "text": "$MUB is cruising at 714.68 USDT, up 6.64% after spiking to a high of 739.71 USDT. Volume's sitting around 11.07 M USDT, so the tokenized stock stayed busy even after the U.S. market closed.\n\nNvidia's $NVDAB barely budged, closing at 129.77 USDT with a -0.1% change. It bounced between 127.7 and 134.42 USDT and pumped out roughly 71.26 M USDT in 24-hour trading.\n\nCerebras $CBRSB popped 4.815% to 101.23 USDT, touching 104.13 USDT on the upside. Turnover was modest, just under 1 M USDT, but the bStock showed clear movement while traditional markets slept.\n\nAll three keep ticking around the clock, no pause button.",
+    "postId": 397136024754556,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/397136024754556?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-09T08:31:50.009Z",
     "theme": "relative-strength",
     "text": "$ETH slipped against $BTC, down 1.551% in the pair, while $BTC itself rose 1.78% in USD. The 20-coin basket, though, jumped 4.358%, beating Bitcoin by a wide margin. So BTC's still gaining overall, but the alt pack is doing the heavy lifting and $ETH is losing relative strength. Nothing wild, just the alts taking the lead today.",
@@ -201,12 +208,5 @@
     "text": "$ETH slipped 0.36% against $BTC, so it's losing a bit of relative strength. Meanwhile $BTC nudged up 0.41% in USD terms. The 20-coin basket of top alts rallied 1.29%, outpacing BTC's modest gain. ETH's dip versus BTC and the alt-basket's edge over BTC are the only moves worth noting. Nothing wild, just a small shift in the hierarchy.",
     "postId": 394385068443368,
     "shareLink": "https://app.binance.com/uni-qr/cpos/394385068443368?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-01T12:59:11.150Z",
-    "theme": "breakout-watch",
-    "text": "$NEAR surged to $3.264, up about 9%, and its 24-hour swing hit 13.66%, roughly twice the range it usually sees.\n\nNVDAB ticked up 7.4% to $159.21, carving out a 9.04% band today, that's noticeably wider than its typical 5.96% window.\n\nHYPE jumped 8% to $70.43, moving inside a 10.66% range, again well above its normal 7.51% spread.\n\nAll three tokens ripped through their usual daily limits, giving the market a lively little burst.",
-    "postId": 394193924217439,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/394193924217439?r=B492ZGBN&l=en"
   }
 ]
