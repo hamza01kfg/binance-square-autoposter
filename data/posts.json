@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-11T23:12:01.876Z",
+    "theme": "breakout-watch",
+    "text": "$ATUSDT went crazy, swinging roughly six times its normal daily range and ending up at $0.1572 after a 277% jump.\n\n$SOXLBUSDT barely budged; its 24-hour spread was right around the weekly average, closing at $34.19 with an 11.5% gain.\n\n$ZECUSDT stayed in a tight lane, its price moving less than usual and finishing at $717.68, down 4.1%.\n\nJust a wild ride for ATU, the others kept it calm.",
+    "postId": 397883481107218,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/397883481107218?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-11T12:46:10.764Z",
     "theme": "relative-strength",
     "text": "$ETH is gaining on $BTC, up 1.572% while $BTC slipped 3.298% in the last 24 h. In the 20-coin basket, the average alt rose 18.5398%, so the whole group outperformed $BTC by a wide margin. $ETH's 0.03102 $BTC price reflects that extra strength against the king. Bottom line: $BTC's losing ground, $ETH's pulling ahead, and the alt basket is crushing the benchmark. Nothing wild, just the usual 24-hour shuffle.",
@@ -201,12 +208,5 @@
     "text": "$BTC fell 2.66% to $51,118, wobbling between a high of $55,059 and a low of $50,100. Volume stayed solid at 115k BTC, total quote about $6.03 B.\n\n$ETH rose 2.97% to $1,567, after testing $1,665 earlier and finding support near $1,480. Over a million ETH traded, pushing quote volume past $1.58 B.\n\n$BNB slipped 2.11% to $500.26, down from a peak of $529.18 and barely above the $494 floor. Roughly 377k BNB moved, generating $192 M in quote volume.\n\nAll three showed clear swing ranges in the last 24 h; keep an eye on whether they respect those highs and lows as the day rolls on.",
     "postId": 395241092668259,
     "shareLink": "https://app.binance.com/uni-qr/cpos/395241092668259?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-03T22:46:39.556Z",
-    "theme": "tokenized-stocks",
-    "text": "$SNDKB spiked to 106.05 USDT, up 19.48% on the day, after bouncing off a low of 87.59 and hitting 107.66. Volume's sitting around 15.2 million USDT, so the move's got real depth.\n\nMicron's bStock ($MUB) is cruising at 770.6 USDT, up 7.51% since open. It's been trading in a tight band, high 774.55, low 708.78, and has pulled in about 17.2 million USDT of trades.\n\nNvidia's token ($NVDAB) barely budged, closing at 150.99 USDT, down 0.26% with a range of 145.33-153.15. Still, 57.7 million USDT swapped hands, showing the 24/7 market stays busy even when price is flat.",
-    "postId": 395046090491058,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/395046090491058?r=B492ZGBN&l=en"
   }
 ]
