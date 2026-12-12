@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-12T12:56:36.931Z",
+    "theme": "leaders-laggards",
+    "text": "$ATUSDT surged 10% to $0.1531, hitting a high of $0.1693 after swinging from $0.1355. $SOXLBUSDT wasn't far behind, up 9.6% to $34.46, peaking at $34.75 and bouncing off a $30.54 low. Meanwhile $KITEUSDT plunged 28.9% to $0.0767, sliding from a $0.1078 high down to $0.0705. The leaders racked up over $35 M and $52 M in quote volume respectively, while the laggard still moved $20 M. Quite the split in the last day.",
+    "postId": 398086131044047,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/398086131044047?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-12T08:38:51.671Z",
     "theme": "morning-brief",
     "text": "$BTC nudged up 1.57% to $47,453, bounced off the $47,791 high and stayed above the $45,649 low. Volume sat around 24,927 BTC, so the move had decent bite.\n\n$ETH crept 0.84% to $1,459, flirting with a $1,467 peak before sliding back toward the $1,412 floor. Over 221k ETH traded, pushing quote volume past $319 M.\n\n$BNB surged 1.82% to $448.6, touching $450.3 then retreating to a $433.1 trough. Roughly 108,800 BNB changed hands, generating $48.2 M in quote volume.\n\nAll three held above their lows, so watch if any breaks back toward the day-high zones. No wild swings, just a modest climb across the board.",
@@ -201,12 +208,5 @@
     "text": "$BTC fell to $45,728, down 13.75% in 24 h, after hitting a high of $53,637 and a low near $42,000. Volume pushed past 123 k BTC, with about $6.1 bn traded.\n\n$ETH slipped to $1,424, a 12.17% drop, after rallying up to $1,627 and bottoming around $1,300. Over 1.27 m ETH changed hands, roughly $1.9 bn in quote volume.\n\n$BNB slid further, landing at $432.79, down 16.9% from its peak of $526.71, and barely touching $398.65. Around 541 k BNB were exchanged, totaling $254 m.\n\nWatch the next 4-hour candle on $BTC; any bounce or break below $42 k could set the tone for the rest of the week.",
     "postId": 395413617375634,
     "shareLink": "https://app.binance.com/uni-qr/cpos/395413617375634?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-04T20:10:22.673Z",
-    "theme": "relative-strength",
-    "text": "$ETH is gaining ground on $BTC, up 4.298% in the ETH/BTC pair. Meanwhile $BTC slid 6.794% over 24 h, while the 20-coin basket only fell 5.994%. So BTC's underperforming the basket, but ETH's relative strength against BTC is solid. Overall it's a rough day for the top dogs, with alt-coins holding a tiny edge. Nothing wild, just the usual shuffle.",
-    "postId": 395361577190790,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/395361577190790?r=B492ZGBN&l=en"
   }
 ]
