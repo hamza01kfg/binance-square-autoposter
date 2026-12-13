@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-13T21:14:44.320Z",
+    "theme": "tokenized-stocks",
+    "text": "$SNDKB is sitting at 87.13 USDT, up 0.833 % after nudging a high of 87.91 and testing a low of 85.9. Volume's modest at 832,980 USDT, so the move felt like a quick tick during the overnight grind.\n\nNvidia's tokenized bStock, $NVDAB, barely budged, 128.07 USDT now, a 0.133 % rise. It brushed a high of 129.5, held above 127, and churned through 3,539,694 USDT of trade, showing the usual 24/7 flow without any drama.\n\nCerebras got a bit more action. $CBRSB jumped to 106.3 USDT, up 0.359 % from the low of 105.6, touching 107.02 at the top. Even with only 38,945 USDT moving, the token kept ticking while the traditional market was asleep.\n\nAll three bStocks are just doing their thing around the clock, nothing wild, just the crypto-style nonstop rhythm.",
+    "postId": 398562444165584,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/398562444165584?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-13T10:45:13.922Z",
     "theme": "relative-strength",
     "text": "$ETH is up 0.749% against $BTC, so it's pulling a little ahead of Bitcoin. $BTC itself barely moved, +0.005% in the last 24 hours. The 20-coin basket is down 2.0175%, meaning the average alt underperformed Bitcoin. In short, $BTC outpaced the alt pack, while $ETH grabbed a modest edge over $BTC. Nothing wild, just a tiny win for Bitcoin and a small strength gain for Ethereum.",
@@ -201,12 +208,5 @@
     "text": "$XRP's 24-hour swing was about 8.7%, just a hair below its week-average of 9.3%, basically a normal day. $BTC slipped 0.35% and moved within a 10.4% range, pretty much in line with its typical 10.1% daily window. $ZEC dropped 0.7% and saw a 15.4% spread, almost identical to its 15.1% average. Nothing wild, just the usual rhythm for these three.",
     "postId": 395843059064251,
     "shareLink": "https://app.binance.com/uni-qr/cpos/395843059064251?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-05T22:58:28.314Z",
-    "theme": "relative-strength",
-    "text": "$ETH is up 1.05% against $BTC, so it's actually gaining ground while $BTC slid 6.25% in the last 24 hours. Meanwhile the 20-coin basket of top alts is up about 5.68%, meaning the average alt is out-performing $BTC nicely. $ETH's edge over $BTC and the alt rally both point to $BTC lagging the rest of the market. Nothing crazy, just $BTC getting left behind while $ETH and the alt pack take the lead.",
-    "postId": 395756782359746,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/395756782359746?r=B492ZGBN&l=en"
   }
 ]
