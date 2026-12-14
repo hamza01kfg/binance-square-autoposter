@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-14T06:58:29.271Z",
+    "theme": "relative-strength",
+    "text": "$ETH is up 1.73% against $BTC, so it's grabbing a bit of ground. $BTC slipped 1.84% in USD terms, while the 20-token basket dropped 2.92% on average. That means Bitcoin's underperforming the alt set, and ETH's the only one pulling ahead of BTC. Overall it's a modest pull-back across the board, nothing wild.",
+    "postId": 398705906289048,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/398705906289048?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-14T03:00:26.572Z",
     "theme": "daily-recap",
     "text": "$BTC slipped 0.68% to $47,641, hugging the low of $47,127 after hitting $48,745 earlier. $ETH nudged up 0.64% to $1,480, trading near its high of $1,498 and staying above $1,457. $BNB dropped 0.80% to $449.92, pulling back from $460 and skimming the $445.92 floor. Volume was solid across the board, BTC around 17.5k, ETH over 268k, BNB near 74k. Keep an eye on $ETH's next resistance around $1,500; a break could set the tone for the next session.",
@@ -201,12 +208,5 @@
     "text": "$BTC surged to $46,175, up 7.46% on the day, hitting a high of $47,314 before pulling back to a low of $42,540. $ETH ripped higher too, closing at $1,439 with a 10.06% jump, topped out at $1,464 and slid down to $1,300 at its trough. $BNB rode the rally, ending at $458.52, +8.92%, maxing out at $462.55 and dipping to $419.\n\nWatch the next 4-hour candle on $BTC for any sign of a break past $47,300, that level could set the tone for the next swing.",
     "postId": 396063000929717,
     "shareLink": "https://app.binance.com/uni-qr/cpos/396063000929717?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-06T15:29:50.484Z",
-    "theme": "tokenized-stocks",
-    "text": "$NVDAB jumped to 140.53 USDT, up 6.414% on the session, after hitting a high of 142.68 and a low of 131.42. Volume's sitting around 36.68 M USDT, so the move stayed well-filled even as the NYSE was closed.\n\nTesla's tokenized bStock $TSLAB is cruising at 414.84 USDT, modestly +2.117% after a tight range between 404.11 and 415.87. Only about 0.86 M USDT traded, but the price held steady through the night.\n\nThe S&P 500 ETF token $SPYB is barely budging, 731.79 USDT with a 0.9% rise. It nudged between 723.36 and 732.47, volume just 0.22 M USDT. All three keep rolling 24/7, no pause for market close.",
-    "postId": 396000421363479,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/396000421363479?r=B492ZGBN&l=en"
   }
 ]
