@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-14T11:31:34.306Z",
+    "theme": "daily-recap",
+    "text": "$BTC slipped 1.96% to $46,911.83, hugging its low of $46,755 after peaking at $48,164.16. Volume hit 17,011.7, pushing quote volume past $809 M.\n\n$ETH slid 1.62% to $1,455.65, barely breaking its low of $1,451.64 and retreating from a $1,490.31 high. Trade flow was solid, with 262,422 ETH changing hands and $387 M in quote volume.\n\n$BNB dropped 1.42% to $445.81, staying close to its $443.62 floor while the day's high was $452.50. Around 87,661 BNB traded, generating $39.3 M in quote volume.\n\nWatch the $BTC 24-hour low-high spread; a tightening range could set up the next move.",
+    "postId": 398773019383335,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/398773019383335?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-14T06:58:29.271Z",
     "theme": "relative-strength",
     "text": "$ETH is up 1.73% against $BTC, so it's grabbing a bit of ground. $BTC slipped 1.84% in USD terms, while the 20-token basket dropped 2.92% on average. That means Bitcoin's underperforming the alt set, and ETH's the only one pulling ahead of BTC. Overall it's a modest pull-back across the board, nothing wild.",
@@ -201,12 +208,5 @@
     "text": "$BTC up 7.48% in 24h, beating the basket's 3.89% gain. $ETH's price in BTC rose 0.98%, so it's pulling a bit of ground on $BTC. Overall, the top-20 alts are ahead of $BTC, but not by much, just under 4% versus $BTC's 7.48% jump. Nothing wild, just $BTC leading the pack while $ETH nudges closer.",
     "postId": 396112905287651,
     "shareLink": "https://app.binance.com/uni-qr/cpos/396112905287651?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-06T19:44:28.710Z",
-    "theme": "daily-recap",
-    "text": "$BTC surged to $46,175, up 7.46% on the day, hitting a high of $47,314 before pulling back to a low of $42,540. $ETH ripped higher too, closing at $1,439 with a 10.06% jump, topped out at $1,464 and slid down to $1,300 at its trough. $BNB rode the rally, ending at $458.52, +8.92%, maxing out at $462.55 and dipping to $419.\n\nWatch the next 4-hour candle on $BTC for any sign of a break past $47,300, that level could set the tone for the next swing.",
-    "postId": 396063000929717,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/396063000929717?r=B492ZGBN&l=en"
   }
 ]
