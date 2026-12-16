@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-16T10:33:19.674Z",
+    "theme": "daily-recap",
+    "text": "$BTC slipped to $43,700.51, down 3.66% in 24 h, after testing a high of $46,185.45 and barely holding above $43,411. Volume hit 34,117 BTC, pushing quote volume past $1.53 B.\n\n$ETH closed at $1,366.59, a 1.48% drop, after peaking at $1,422.93 and finding support near $1,352.11. Trade flow was solid, with 328,826 ETH changing hands and $458 M in quote volume.\n\n$BNB lingered at $425.87, off 0.58%, after a brief rally to $439.95 and a low of $422.80. It moved 126,308 BNB, generating roughly $54.6 M in quote volume.\n\nWatch the $BTC price action around the $43,500-$44,000 band; any break could set the tone for the next session.",
+    "postId": 399466494186842,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/399466494186842?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-16T07:55:36.048Z",
     "theme": "relative-strength",
     "text": "$ETH is pulling ahead of $BTC, up 1.36% in the BTC pair. Meanwhile $BTC logged a 0.76% rise while the 20-coin basket slipped 1.35% on average, so BTC's out-performing the alts. ETH's edge on BTC shows a bit of relative strength, but overall the broad market's still in the red. Just a modest spread today, nothing wild.",
@@ -201,12 +208,5 @@
     "text": "$SPYB barely budged, up 0.072% to 722.2 USDT, trading between 719.94 USDT low and 725.98 USDT high with about 376k USDT changing hands.\n\nSandisk's token $SNDKB took a sharper dip, down 3.906% to 88.08 USDT; it's been swinging from a 94.19 USDT high to a 86.08 USDT low, and the 24/7 market pushed nearly 10 M USDT through its hands.\n\nCerebras $CBRSB is also on the downside, sliding 4.598% to 95.24 USDT, range-bound between 94.75 USDT and 102.02 USDT, with roughly 1.08 M USDT volume.\n\nAll three bStocks are moving around the clock, so the numbers keep shifting even when the NYSE is closed. Nothing wild, just the usual after-hours flow.",
     "postId": 396868726681543,
     "shareLink": "https://app.binance.com/uni-qr/cpos/396868726681543?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-08T22:53:53.807Z",
-    "theme": "morning-brief",
-    "text": "$BTC slipped to $47,499.97, down 0.82% in 24 h, after hitting a high of $48,168 and a low of $46,191.05. Volume sat around 26,652 BTC, with about $1.26 B traded.\n\n$ETH fell 1.57% to $1,434.17, after ranging between $1,467.2 and $1,407. Volume was hefty, roughly 376,152 ETH, translating to $540.9 M.\n\n$BNB dropped 0.78% to $448.33, touching $454.88 on the upside and $436.75 on the downside. Trade flow hit 152,749 BNB, about $68.4 M in quote volume.\n\nAll three tokens showed modest declines and stayed within tight bands. Nothing wild, just a steady pullback across the board.",
-    "postId": 396817341285993,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/396817341285993?r=B492ZGBN&l=en"
   }
 ]
