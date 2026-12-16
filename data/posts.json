@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-16T20:39:32.011Z",
+    "theme": "daily-recap",
+    "text": "$BTC slid to $43,875, down 3.57% with a high of $45,564 and a low of $42,507. Volume held around 35k BTC, pushing quote volume past $1.5 B.\n\n$ETH fell to $1,353, a 3.98% drop, after testing $1,415 before settling near $1,305. It churned through 367k ETH, generating roughly $500 M in quote volume.\n\n$BNB ended at $426.89, off 2.86%, after peaking at $439.95 and bottoming at $416.11. Trade activity hit 121k BNB, with about $51.7 M moved on the quote side.\n\nWatch the next 24-hour swing in $BTC's volume; any spike could hint at fresh positioning before the weekend.",
+    "postId": 399615475309428,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/399615475309428?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-16T16:59:05.818Z",
     "theme": "daily-recap",
     "text": "$BTC slipped to $42,888, down 4.7% with the day's high at $45,864 and a low barely above $42,547. Volume held around 33.7k BTC, pushing quote volume past $1.48 bn.\n\n$ETH fell 5.2% to $1,313.28, having peaked at $1,422.93 and found support near $1,304.55. Heavy hands moved roughly 368k ETH, generating $505 m in quote volume.\n\n$BNB dropped 3.1% to $418.45, after testing $439.95 and settling close to its $416.11 floor. About 115.9k BNB swapped, worth $49.7 m in quote terms.\n\nWatch the $BTC price floor around $42.5k, if it holds, we'll see whether the next bounce can reclaim the $45k-plus range.",
@@ -201,12 +208,5 @@
     "text": "$MUB is cruising at 714.68 USDT, up 6.64% after spiking to a high of 739.71 USDT. Volume's sitting around 11.07 M USDT, so the tokenized stock stayed busy even after the U.S. market closed.\n\nNvidia's $NVDAB barely budged, closing at 129.77 USDT with a -0.1% change. It bounced between 127.7 and 134.42 USDT and pumped out roughly 71.26 M USDT in 24-hour trading.\n\nCerebras $CBRSB popped 4.815% to 101.23 USDT, touching 104.13 USDT on the upside. Turnover was modest, just under 1 M USDT, but the bStock showed clear movement while traditional markets slept.\n\nAll three keep ticking around the clock, no pause button.",
     "postId": 397136024754556,
     "shareLink": "https://app.binance.com/uni-qr/cpos/397136024754556?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-09T08:31:50.009Z",
-    "theme": "relative-strength",
-    "text": "$ETH slipped against $BTC, down 1.551% in the pair, while $BTC itself rose 1.78% in USD. The 20-coin basket, though, jumped 4.358%, beating Bitcoin by a wide margin. So BTC's still gaining overall, but the alt pack is doing the heavy lifting and $ETH is losing relative strength. Nothing wild, just the alts taking the lead today.",
-    "postId": 396959374972320,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/396959374972320?r=B492ZGBN&l=en"
   }
 ]
