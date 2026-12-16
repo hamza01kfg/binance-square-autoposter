@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-16T02:09:26.557Z",
+    "theme": "tokenized-stocks",
+    "text": "$NVDAB slipped to 118.11 USDT, down 4.704% on the 24/7 grind, after testing a high of 124.83 and finding support near 117.17. Volume sat around 47.7 million USDT, so the move was well-filled.\n\nTesla's token, $TSLAB, nudged up 0.718% to 364.48 USDT. It's been bouncing between a 361.53 low and a 379 high, with roughly 4.9 million USDT changing hands.\n\nCircle's bStock, $CRCLB, took a 5.811% hit, landing at 40.36 USDT. The price fell from a 43.6 peak down to just above 40.1, and traders pushed about 13.8 million USDT through the market.\n\nAll three are moving while the traditional markets sleep, so you're getting price action round the clock. Nothing wild, just the usual crypto-time swing.",
+    "postId": 399342659338785,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/399342659338785?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-15T17:35:46.946Z",
     "theme": "breakout-watch",
     "text": "$EDEN went wild, swinging about four times its usual daily range and ending around $0.0659 after a 59 % plunge.\n\n$ZEC's 24-hour window was roughly 1.8 × its norm, jittery but still under control, closing at $605.67 with a 12 % drop.\n\n$BNB also felt the stretch, moving about 1.7 × its typical range, slipping 3 % to $431.61.\n\nAll three saw way more volatility than they normally do, but nothing else jumped out.",
@@ -201,12 +208,5 @@
     "text": "$BTC's at $47,784, down 1.66% in 24h, fell from a high of $48,766 to a low of $46,067. Volume sat around 38k BTC, $1.8 B traded.\n\n$ETH slipped 3.82% to $1,446, hit $1,518 max, bottomed near $1,424. Roughly 478k ETH moved, $697 M in quote volume.\n\n$BNB dropped 3.58% to $450.74, topped out at $468.8, dipped to $444.18. Traded about 195k BNB, $87.9 M worth.\n\nAll three slid hard today; watch if any finds support near yesterday's lows.",
     "postId": 396612215775980,
     "shareLink": "https://app.binance.com/uni-qr/cpos/396612215775980?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-08T05:34:40.909Z",
-    "theme": "relative-strength",
-    "text": "$ETH slipped 1.96% against $BTC, so it's losing ground in the pair. Meanwhile $BTC dropped 0.98% in USD terms, but that's a smaller dip than the 20-coin basket's 1.33% average loss. In other words, Bitcoin's out-performed the top alts today. ETH's relative weakness and BTC's slight edge paint a quiet, down-trend across the board. Nothing wild, just a modest pullback for the major players.",
-    "postId": 396561943721278,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/396561943721278?r=B492ZGBN&l=en"
   }
 ]
