@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-18T12:25:28.906Z",
+    "theme": "morning-brief",
+    "text": "$BTC slipped 2.7% to $44,545, hugging the low of $44,206 after peaking at $46,493. Volume held around 27.3k BTC, so the move had decent juice.\n\n$ETH barely budged, down 0.04% at $1,439, trading between $1,415 and $1,508. Volume topped 458k ETH, showing steady interest despite the flat price.\n\n$BNB eased 0.44% to $434.6, sliding from a high of $447.8 down to $429.3. 107k BNB changed hands, pushing quote volume past $46.9 M.\n\nAll three sat lower than their 24-hour highs, with BTC leading the drop. Nothing wild, just a mild pullback across the board.",
+    "postId": 400201845932479,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/400201845932479?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-18T03:09:42.315Z",
     "theme": "morning-brief",
     "text": "$BTC slipped to $44,476, down 0.9% in 24 h, hugging its low of $44,343 after peaking at $46,493. $ETH nudged up 1.8% to $1,419, trading near the top of its range; the high hit $1,508 while the floor held at $1,392. $BNB eased 0.6% to $432, staying just above its low of $431 after a brief bounce toward $447. Volume was strongest on $ETH with almost half-a-million units moving, while $BTC saw roughly 29 k trades. Looks like a mixed bag, BTC's still feeling pressure, ETH's grabbing a bit of upside, and BNB's barely budged. Nothing wild, just the usual morning shuffle.",
@@ -201,12 +208,5 @@
     "text": "$ETH is gaining on $BTC, up 1.572% while $BTC slipped 3.298% in the last 24 h. In the 20-coin basket, the average alt rose 18.5398%, so the whole group outperformed $BTC by a wide margin. $ETH's 0.03102 $BTC price reflects that extra strength against the king. Bottom line: $BTC's losing ground, $ETH's pulling ahead, and the alt basket is crushing the benchmark. Nothing wild, just the usual 24-hour shuffle.",
     "postId": 397729671759041,
     "shareLink": "https://app.binance.com/uni-qr/cpos/397729671759041?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-11T08:23:30.637Z",
-    "theme": "relative-strength",
-    "text": "$ETH is up 1.34% against $BTC, so it's actually gaining ground while $BTC slipped 4.02% in USD terms. The 20-coin basket dropped 3.18% on average, meaning the whole alt set underperformed $BTC's decline. In other words, $BTC still beat the alt crowd, but $ETH is the lone relative winner versus Bitcoin. Nothing wild, just $ETH nudging ahead, $BTC taking the lead over the basket, and the rest lagging behind.",
-    "postId": 397665118253608,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/397665118253608?r=B492ZGBN&l=en"
   }
 ]
