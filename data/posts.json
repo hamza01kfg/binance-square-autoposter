@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-19T20:08:22.875Z",
+    "theme": "morning-brief",
+    "text": "$BTC bounced back to $46,913.17, up 2.63% in 24h, after hitting a high of $47,478 and a low of $45,469.83. Volume sat around 19,909 BTC, pushing quote volume past $929 M.\n\n$ETH climbed to $1,543.71, gaining 2.86% with a swing from $1,490.32 up to $1,589.97. Heavy hands moved roughly 344k ETH, translating to $533 M in quote volume.\n\n$BNB nudged higher to $452, +1.78% after ranging between $441.70 and $457.63. Trade flow hit about 105,753 BNB, delivering $47.7 M in quote volume.\n\nAll three showed upside, but BTC's range was the widest and its volume the biggest. Keep an eye on whether the next bar can hold above the $47K ceiling.",
+    "postId": 400669502501190,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/400669502501190?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-19T16:21:29.108Z",
     "theme": "daily-recap",
     "text": "$BTC jumped to $47,225, up 4.27% on the day, peaking at $47,478 before easing to a low of $45,218. Volume hit about 21.2k BTC, moving roughly $983.8 M in quote terms.\n\n$ETH rallied to $1,564, a 4.99% gain, touching $1,589.97 and finding support near $1,485.99. Around 369k ETH changed hands, shifting $569 M in USDT.\n\n$BNB nudged higher to $455.4, +3.48%, with a high of $457.63 and a low of $439.7. Trade flow was 113.6k BNB, translating to $51.1 M.\n\nWatch the next 4-hour candle on $BTC, if it breaches the $47,500-$48,000 window we'll see whether the bounce holds.",
@@ -201,12 +208,5 @@
     "text": "$BTC's at $48,065, up 1.18% in 24 h. It hit $48,288 on the upside, then fell back to a low of $47,388. Volume's around 14.3 k BTC, $685 M on the quote side.\n\n$ETH nudged 1.08% to $1,473.5. The peak was $1,479.44, floor $1,451.89, with 135 k ETH traded and $198 M in quote volume.\n\n$BNB rose 1.44% to $454.33, brushed $454.68 before slipping to $447.58. 60 k BNB moved, generating $27.2 M quote.\n\nWatch $BTC's range; it's still bouncing between $47.4k-$48.3k. $ETH's tight band suggests the next move may come from the $1,460-$1,480 window. $BNB's swing near $447-$455 could set the tone for short-term flow. Just a steady climb across the trio, no wild swings.",
     "postId": 398303339173132,
     "shareLink": "https://app.binance.com/uni-qr/cpos/398303339173132?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-12T21:56:03.303Z",
-    "theme": "leaders-laggards",
-    "text": "$GIGGLEUSDT shot up 14.3% to $20.28, trading near its $22.24 high and pulling a hefty $10.7 M in quote volume. $MONUSDT followed with a 10.7% gain, landing at $0.00727 after swinging between $0.00619 and $0.00786, also moving over $10 M. Meanwhile $KITEUSDT tumbled 20.6% to $0.0738, stuck close to its $0.0705 low and still churned $17.3 M. Winners sprinted, loser slumped, just how the 24-hour story played out.",
-    "postId": 398218703657628,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/398218703657628?r=B492ZGBN&l=en"
   }
 ]
