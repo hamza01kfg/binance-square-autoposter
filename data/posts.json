@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-19T16:21:29.108Z",
+    "theme": "daily-recap",
+    "text": "$BTC jumped to $47,225, up 4.27% on the day, peaking at $47,478 before easing to a low of $45,218. Volume hit about 21.2k BTC, moving roughly $983.8 M in quote terms.\n\n$ETH rallied to $1,564, a 4.99% gain, touching $1,589.97 and finding support near $1,485.99. Around 369k ETH changed hands, shifting $569 M in USDT.\n\n$BNB nudged higher to $455.4, +3.48%, with a high of $457.63 and a low of $439.7. Trade flow was 113.6k BNB, translating to $51.1 M.\n\nWatch the next 4-hour candle on $BTC, if it breaches the $47,500-$48,000 window we'll see whether the bounce holds.",
+    "postId": 400613740539375,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/400613740539375?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-19T11:48:00.794Z",
     "theme": "morning-brief",
     "text": "$BTC's at $47,218, up 6.1% in 24h, bounced from a low of $43,818 to a high of $47,478. Volume's around 27k BTC, so the move had decent juice.\n\n$ETH jumped 8.6% to $1,566.05, trading between $1,419.53 and $1,589.97. Over 443k ETH swapped, pushing quote volume past $674 M.\n\n$BNB rose 5.1% to $455.40, peaked at $457.63 after a dip to $428.10. Roughly 124k BNB traded, with $55.5 M in quote volume.\n\nAll three broke their 24-hour lows and closed near the tops, showing a clean upside swing. Keep an eye on whether the volume holds up as they test those highs again.",
@@ -201,12 +208,5 @@
     "text": "$GIGGLEUSDT shot up 14.3% to $20.28, trading near its $22.24 high and pulling a hefty $10.7 M in quote volume. $MONUSDT followed with a 10.7% gain, landing at $0.00727 after swinging between $0.00619 and $0.00786, also moving over $10 M. Meanwhile $KITEUSDT tumbled 20.6% to $0.0738, stuck close to its $0.0705 low and still churned $17.3 M. Winners sprinted, loser slumped, just how the 24-hour story played out.",
     "postId": 398218703657628,
     "shareLink": "https://app.binance.com/uni-qr/cpos/398218703657628?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-12T12:56:36.931Z",
-    "theme": "leaders-laggards",
-    "text": "$ATUSDT surged 10% to $0.1531, hitting a high of $0.1693 after swinging from $0.1355. $SOXLBUSDT wasn't far behind, up 9.6% to $34.46, peaking at $34.75 and bouncing off a $30.54 low. Meanwhile $KITEUSDT plunged 28.9% to $0.0767, sliding from a $0.1078 high down to $0.0705. The leaders racked up over $35 M and $52 M in quote volume respectively, while the laggard still moved $20 M. Quite the split in the last day.",
-    "postId": 398086131044047,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/398086131044047?r=B492ZGBN&l=en"
   }
 ]
