@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-20T11:55:02.193Z",
+    "theme": "morning-brief",
+    "text": "$BTC slipped to $46,518.67, down 1.56% in 24 h, after hitting a high of $47,453.42 and finding support near $46,147.98. Volume sat around 11,661 BTC, pushing quote volume past $545 M.\n\n$ETH nudged lower to $1,551.81, a 0.90% dip, with the day's range bounded by $1,570.15 up and $1,531.21 down. Trades summed to roughly 177,200 ETH, moving about $275 M in USDT.\n\n$BNB closed at $451.70, also down 0.90%, after testing $457.60 and holding above $446.80. Around 52,900 BNB exchanged, generating $23.9 M in quote volume.\n\nAll three slid modestly; keep an eye on the next resistance levels they brushed today. Looks like a calm pull-back across the board.",
+    "postId": 400902152515590,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/400902152515590?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-20T02:48:39.597Z",
     "theme": "leaders-laggards",
     "text": "$ENA surged 6.7% to $0.1306, hitting $0.139 at the top and pulling in $46.2 M of volume. $WLD isn't far behind, up 5.2% to $0.2587, with a high of $0.2734 and $25.1 M traded. Meanwhile $STRK slipped 3.2% to $0.04449, low of $0.04378 and $15.1 M in volume. Gains on the left, losses on the right, just a typical 24-hour flip.",
@@ -201,12 +208,5 @@
     "text": "$ETH is up 0.749% against $BTC, so it's pulling a little ahead of Bitcoin. $BTC itself barely moved, +0.005% in the last 24 hours. The 20-coin basket is down 2.0175%, meaning the average alt underperformed Bitcoin. In short, $BTC outpaced the alt pack, while $ETH grabbed a modest edge over $BTC. Nothing wild, just a tiny win for Bitcoin and a small strength gain for Ethereum.",
     "postId": 398407736514674,
     "shareLink": "https://app.binance.com/uni-qr/cpos/398407736514674?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-13T06:47:40.736Z",
-    "theme": "leaders-laggards",
-    "text": "$BARD surged 27.5% to $0.0903, trading between $0.0697 and $0.114 with over $11.8 M volume. Meanwhile $EDEN slid 15.3% to $0.0982, its low hitting $0.0713 and pulling in $27.6 M volume. $ZEC dropped 2.2% to $729.9, wobbling from $712.8 up to $749.6 on $57.8 M of trades. One token roaring ahead, two getting crushed, just the way the 24-hour story unfolded.",
-    "postId": 398349355499352,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/398349355499352?r=B492ZGBN&l=en"
   }
 ]
