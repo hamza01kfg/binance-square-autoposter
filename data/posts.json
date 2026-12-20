@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-20T16:36:36.243Z",
+    "theme": "daily-recap",
+    "text": "$BTC slipped 1.41% to $46,533, hugging its low of $45,900 after peaking at $47,442. Volume sat around 14.9k BTC, pulling about $698 M in quote flow.\n\n$ETH dropped 1.48% to $1,539, stuck near the $1,515 floor while the high hit $1,585. Roughly 233k ETH traded, moving $362 M in quote volume.\n\n$BNB nudged down 1.01% to $450.7, swinging between $445.3 and $457.4. It saw 63.6k BNB exchanged, generating $28.7 M in quote volume.\n\nWatch the $BTC 24-hour range: the gap between its high and low is just $1,542, a tighter band than ETH's $70 swing. If that spread widens, it could signal the next volatility burst.",
+    "postId": 400971350551650,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/400971350551650?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-20T11:55:02.193Z",
     "theme": "morning-brief",
     "text": "$BTC slipped to $46,518.67, down 1.56% in 24 h, after hitting a high of $47,453.42 and finding support near $46,147.98. Volume sat around 11,661 BTC, pushing quote volume past $545 M.\n\n$ETH nudged lower to $1,551.81, a 0.90% dip, with the day's range bounded by $1,570.15 up and $1,531.21 down. Trades summed to roughly 177,200 ETH, moving about $275 M in USDT.\n\n$BNB closed at $451.70, also down 0.90%, after testing $457.60 and holding above $446.80. Around 52,900 BNB exchanged, generating $23.9 M in quote volume.\n\nAll three slid modestly; keep an eye on the next resistance levels they brushed today. Looks like a calm pull-back across the board.",
@@ -201,12 +208,5 @@
     "text": "$SNDKB is sitting at 87.13 USDT, up 0.833 % after nudging a high of 87.91 and testing a low of 85.9. Volume's modest at 832,980 USDT, so the move felt like a quick tick during the overnight grind.\n\nNvidia's tokenized bStock, $NVDAB, barely budged, 128.07 USDT now, a 0.133 % rise. It brushed a high of 129.5, held above 127, and churned through 3,539,694 USDT of trade, showing the usual 24/7 flow without any drama.\n\nCerebras got a bit more action. $CBRSB jumped to 106.3 USDT, up 0.359 % from the low of 105.6, touching 107.02 at the top. Even with only 38,945 USDT moving, the token kept ticking while the traditional market was asleep.\n\nAll three bStocks are just doing their thing around the clock, nothing wild, just the crypto-style nonstop rhythm.",
     "postId": 398562444165584,
     "shareLink": "https://app.binance.com/uni-qr/cpos/398562444165584?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-13T10:45:13.922Z",
-    "theme": "relative-strength",
-    "text": "$ETH is up 0.749% against $BTC, so it's pulling a little ahead of Bitcoin. $BTC itself barely moved, +0.005% in the last 24 hours. The 20-coin basket is down 2.0175%, meaning the average alt underperformed Bitcoin. In short, $BTC outpaced the alt pack, while $ETH grabbed a modest edge over $BTC. Nothing wild, just a tiny win for Bitcoin and a small strength gain for Ethereum.",
-    "postId": 398407736514674,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/398407736514674?r=B492ZGBN&l=en"
   }
 ]
