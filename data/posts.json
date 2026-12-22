@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-22T04:50:14.305Z",
+    "theme": "morning-brief",
+    "text": "$BTC's at $45,692.69, down 0.033% in 24 h, wobbling between a high of $46,085.11 and a low of $44,468. Volume hit 22,204 BTC. $ETH slipped to $1,495.32, off 0.956%, with a swing from $1,525.96 down to $1,458.39; 281,299 ETH traded. $BNB landed at $445, down 0.247%, after testing $448.30 and finding support near $435.10; 86,351 BNB changed hands. All three sat just under their daily peaks, so watch if they break back toward those highs. No big surprises, just a modest pullback across the board.",
+    "postId": 401505542913858,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/401505542913858?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-21T23:29:22.340Z",
     "theme": "daily-recap",
     "text": "$BTC slipped to $44,936, down 3.07% with a high of $46,472 and a low of $44,468. Volume held around 20.5k BTC, pushing quote volume past $931 M.\n\n$ETH fell 3.63% to $1,482, after testing $1,543 before settling near $1,458. It churned through 303k ETH, generating about $453 M in quote volume.\n\n$BNB dropped 2.15% to $440.8, hovering between $435 and $451.6. Trade flow was 86.9k BNB, moving roughly $38 M in quote terms.\n\nWatch the next 24-hour $BTC volatility index, any spike could spill over to the alt-pair moves.",
@@ -201,12 +208,5 @@
     "text": "$EDEN went crazy, swinging about three times its normal daily range and ending around $0.0775. The token dropped nearly 48% in 24 h, so the price band stretched to roughly 196% versus its typical 57% swing.\n\n$BNB was also lively, moving through a range almost twice what it usually sees, about 7.6% today versus a 3.9% average. The BNB/USDT pair slipped a little over 2.5% to $434.34.\n\n$ZEC had a wider-than-usual day too, covering about 16.2% of price movement compared with its 9% norm, and it fell about 10% to $632.86.\n\nAll three tokens showed more volatility than they normally do, but nothing else crazy on the board.",
     "postId": 399152036394558,
     "shareLink": "https://app.binance.com/uni-qr/cpos/399152036394558?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-15T09:16:40.812Z",
-    "theme": "leaders-laggards",
-    "text": "$MIRA surged 19% to $0.034, hitting $0.05445 before easing back. $STRK popped 8% and nudged up to $0.04237, trading inside a tight $0.03785-$0.04383 range. Meanwhile $ZEC slid 12% to $626.21, dropping from a high of $718.99 and staying near the $607.8 low. The winners are grabbing cheap volume, the loser's still bleeding hard. Looks like a clean split between the short-term rockets and the heavy-handed dip.",
-    "postId": 399093762921763,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/399093762921763?r=B492ZGBN&l=en"
   }
 ]
