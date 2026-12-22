@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-22T13:48:48.012Z",
+    "theme": "relative-strength",
+    "text": "$ETH slipped 1.308% against $BTC, so it's losing ground in the direct pair. Meanwhile $BTC edged up 0.254% over 24 h. The 20-coin basket is down about 3.275%, meaning $BTC is beating the average alt by a wide margin. ETH's pullback and BTC's modest gain set the tone: BTC's the only one holding its own while the broader alt market slides. Nothing wild, just $BTC staying ahead while $ETH falls behind it.",
+    "postId": 401637899878751,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/401637899878751?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-22T04:50:14.305Z",
     "theme": "morning-brief",
     "text": "$BTC's at $45,692.69, down 0.033% in 24 h, wobbling between a high of $46,085.11 and a low of $44,468. Volume hit 22,204 BTC. $ETH slipped to $1,495.32, off 0.956%, with a swing from $1,525.96 down to $1,458.39; 281,299 ETH traded. $BNB landed at $445, down 0.247%, after testing $448.30 and finding support near $435.10; 86,351 BNB changed hands. All three sat just under their daily peaks, so watch if they break back toward those highs. No big surprises, just a modest pullback across the board.",
@@ -201,12 +208,5 @@
     "text": "$EDEN went wild, swinging about four times its usual daily range and ending around $0.0659 after a 59 % plunge.\n\n$ZEC's 24-hour window was roughly 1.8 × its norm, jittery but still under control, closing at $605.67 with a 12 % drop.\n\n$BNB also felt the stretch, moving about 1.7 × its typical range, slipping 3 % to $431.61.\n\nAll three saw way more volatility than they normally do, but nothing else jumped out.",
     "postId": 399216422257497,
     "shareLink": "https://app.binance.com/uni-qr/cpos/399216422257497?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-15T13:13:47.750Z",
-    "theme": "breakout-watch",
-    "text": "$EDEN went crazy, swinging about three times its normal daily range and ending around $0.0775. The token dropped nearly 48% in 24 h, so the price band stretched to roughly 196% versus its typical 57% swing.\n\n$BNB was also lively, moving through a range almost twice what it usually sees, about 7.6% today versus a 3.9% average. The BNB/USDT pair slipped a little over 2.5% to $434.34.\n\n$ZEC had a wider-than-usual day too, covering about 16.2% of price movement compared with its 9% norm, and it fell about 10% to $632.86.\n\nAll three tokens showed more volatility than they normally do, but nothing else crazy on the board.",
-    "postId": 399152036394558,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/399152036394558?r=B492ZGBN&l=en"
   }
 ]
