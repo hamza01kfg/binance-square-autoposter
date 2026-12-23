@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-23T13:30:22.723Z",
+    "theme": "breakout-watch",
+    "text": "$ZEC surged hard, swinging about three times its normal daily range and ending the day around $729.6, up roughly 20 % in 24 h.\n\n$BTC's moves were noticeably wider too, the 24-hour spread hit about 9.8 % versus its typical 5.6 %, pushing the price to $47,193 with a 4.4 % gain.\n\n$BNB also broke out of its usual band, covering a 7.4 % range compared to the usual 4.5 %, and settled near $451, up just under 2 %.\n\nAll three tokens were more volatile than they normally are, but nothing else jumped out of the data.",
+    "postId": 401987266972328,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/401987266972328?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-23T03:59:01.693Z",
     "theme": "relative-strength",
     "text": "$ETH slipped against $BTC, down 1.975% to 0.03226 BTC. Meanwhile $BTC rallied 2.675% in USD terms, outpacing the 20-coin basket whose average gain was just 0.165%. So BTC's beating the most-traded alts, and ETH's losing a bit of relative strength. Nothing wild, just $BTC pulling ahead while $ETH eases off.",
@@ -201,12 +208,5 @@
     "text": "$BTC slipped to $43,700.51, down 3.66% in 24 h, after testing a high of $46,185.45 and barely holding above $43,411. Volume hit 34,117 BTC, pushing quote volume past $1.53 B.\n\n$ETH closed at $1,366.59, a 1.48% drop, after peaking at $1,422.93 and finding support near $1,352.11. Trade flow was solid, with 328,826 ETH changing hands and $458 M in quote volume.\n\n$BNB lingered at $425.87, off 0.58%, after a brief rally to $439.95 and a low of $422.80. It moved 126,308 BNB, generating roughly $54.6 M in quote volume.\n\nWatch the $BTC price action around the $43,500-$44,000 band; any break could set the tone for the next session.",
     "postId": 399466494186842,
     "shareLink": "https://app.binance.com/uni-qr/cpos/399466494186842?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-16T07:55:36.048Z",
-    "theme": "relative-strength",
-    "text": "$ETH is pulling ahead of $BTC, up 1.36% in the BTC pair. Meanwhile $BTC logged a 0.76% rise while the 20-coin basket slipped 1.35% on average, so BTC's out-performing the alts. ETH's edge on BTC shows a bit of relative strength, but overall the broad market's still in the red. Just a modest spread today, nothing wild.",
-    "postId": 399427731247399,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/399427731247399?r=B492ZGBN&l=en"
   }
 ]
