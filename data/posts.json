@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-24T13:38:11.637Z",
+    "theme": "morning-brief",
+    "text": "$BTC jumped to $48,681, up 3.6% in 24h, after hitting a high of $48,762 and a low of $46,132. Volume sat around 22,021 BTC, pushing quote volume past $1.04 bn.\n\n$ETH slid up to $1,571, a 4.0% rise, with a top of $1,578 and a floor of $1,483. It traded roughly 344k ETH, generating $528 m in quote volume.\n\n$BNB closed at $464.7, +3.4%, after bouncing between $465.4 and $445. Volume was about 81,725 BNB, giving $37.3 m of quote flow.\n\nWatch the next resistance levels: $48,800 for $BTC, $1,580 for $ETH and $470 for $BNB. No big surprises, just a solid climb across the board.",
+    "postId": 402343082163913,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/402343082163913?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-24T04:03:41.378Z",
     "theme": "morning-brief",
     "text": "$BTC slipped to $47,170.5, up 0.34% on the day, after testing a high of $47,496.52 and finding support near $46,132.61. Volume hovered around 18.7k BTC, pushing quote volume past $879 M.\n\n$ETH nudged higher to $1,529.61, a 0.79% gain, after bouncing off a low of $1,483.44 and flirting with $1,539.03. Heavy hands moved roughly 296k ETH, translating to $449 M in quote volume.\n\n$BNB jumped to $453.5, climbing 1.18% from the session low of $445 and peaking at $456.5. About 75.9k BNB changed hands, adding $34.3 M to the quote side.\n\nAll three sat in a tight range, each edging up modestly. Looks like a calm shuffle across the board, nothing wild, just a gentle push forward.",
@@ -201,12 +208,5 @@
     "text": "No token's daily swing was tighter than its norm in the last 24 hours. All three, $ZEC, $XRP and SOXLB, saw a range a bit wider than their typical week-average, so nothing was unusually compressed. Just a regular day on the range front.",
     "postId": 399721984805587,
     "shareLink": "https://app.binance.com/uni-qr/cpos/399721984805587?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-16T23:22:14.312Z",
-    "theme": "breakout-watch",
-    "text": "$SOXLB surged 21.9% and swung about 1.5 × its normal daily range, ticking up to $37.02. $NEAR slipped 4.4% while its 24-hour spread hit roughly 1.47 × what it usually sees, landing at $2.236. $ETH dropped close to 2% and its price band stretched about 1.53 × the typical width, ending the day around $1,358.03.\n\nAll three moved well beyond their usual limits, but nothing else looked crazy today.",
-    "postId": 399655461766515,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/399655461766515?r=B492ZGBN&l=en"
   }
 ]
