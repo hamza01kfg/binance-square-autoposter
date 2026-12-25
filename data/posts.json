@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-25T18:10:32.099Z",
+    "theme": "daily-recap",
+    "text": "$BTC barely budged, ending the day at $49,400.01. Up 0.261% from yesterday, it swung between $48,201.01 low and a $50,704.68 high, with about 27,649 $BTC traded.\n\n$ETH inched up 0.12% to $1,571.95. The range was tighter, $1,526.40 low to $1,625.73 high, and volume hit roughly 374,935 $ETH.\n\n$BNB closed at $465.70, a 0.237% rise. It bounced from a $456.30 floor to a $476 peak, moving about 98,162 $BNB.\n\nWatch the $BTC quote volume; at 1.369 B USDT it's the biggest flow of the three and could hint at where the next liquidity shift heads.",
+    "postId": 402763907038288,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/402763907038288?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-25T13:28:49.931Z",
     "theme": "leaders-laggards",
     "text": "$STRK surged 5.1% to $0.06278, flashing a high of $0.06841 while volume punched past 39 M USDT. $ZEC jumped almost 5% to $798.2, topping out at $827.3 with 182 M USDT changing hands. Meanwhile $WLD slipped 4.8% to $0.2565, barely breaching $0.2698 and dragging only 13 M USDT volume. Winners are ripping higher, losers are getting squeezed. Nothing wild, just the usual swing between the top gainers and the biggest drags.",
@@ -201,12 +208,5 @@
     "text": "$BTC slipped 2.7% to $44,545, hugging the low of $44,206 after peaking at $46,493. Volume held around 27.3k BTC, so the move had decent juice.\n\n$ETH barely budged, down 0.04% at $1,439, trading between $1,415 and $1,508. Volume topped 458k ETH, showing steady interest despite the flat price.\n\n$BNB eased 0.44% to $434.6, sliding from a high of $447.8 down to $429.3. 107k BNB changed hands, pushing quote volume past $46.9 M.\n\nAll three sat lower than their 24-hour highs, with BTC leading the drop. Nothing wild, just a mild pullback across the board.",
     "postId": 400201845932479,
     "shareLink": "https://app.binance.com/uni-qr/cpos/400201845932479?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-18T03:09:42.315Z",
-    "theme": "morning-brief",
-    "text": "$BTC slipped to $44,476, down 0.9% in 24 h, hugging its low of $44,343 after peaking at $46,493. $ETH nudged up 1.8% to $1,419, trading near the top of its range; the high hit $1,508 while the floor held at $1,392. $BNB eased 0.6% to $432, staying just above its low of $431 after a brief bounce toward $447. Volume was strongest on $ETH with almost half-a-million units moving, while $BTC saw roughly 29 k trades. Looks like a mixed bag, BTC's still feeling pressure, ETH's grabbing a bit of upside, and BNB's barely budged. Nothing wild, just the usual morning shuffle.",
-    "postId": 400065258294281,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/400065258294281?r=B492ZGBN&l=en"
   }
 ]
