@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-26T12:47:06.633Z",
+    "theme": "daily-recap",
+    "text": "$BTC slid to $49,271, down 1.97% with a high of $50,326 and a low of $48,688. Volume hovered around 18.6 k BTC, pushing quote volume past $919 M.\n\n$ETH fell 2.20% to $1,573, touching $1,610 at the top and $1,552 at the bottom. It traded over 274 k ETH, generating roughly $433 M in quote volume.\n\n$BNB drifted lower, ending at $466.2, a 1.25% dip. Its range was $458.6-$472.6, with about 69.6 k BNB moving for $32.4 M in quote volume.\n\nWatch the next 4-hour candle on $BTC for any bounce off the $48,688 floor; a break could set the tone for the day.",
+    "postId": 403038316722473,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/403038316722473?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-26T03:48:18.730Z",
     "theme": "morning-brief",
     "text": "$BTC held near $49,489, up 0.14% in 24 h. It bounced between $49,126 low and $50,705 high, so the day's range was tight around the $49.5K mark.\n\n$ETH nudged up 0.57% to $1,573.98. The pair swung from a $1,561.65 floor to a $1,625.73 ceiling, giving a modest upside while volume stayed strong at 351 k.\n\n$BNB slipped 0.24% to $464.20. It traded inside a narrow $463-$476 band, with 85.9 k coins changing hands.\n\nAll three sat in narrow ranges, price changes barely budged. Looks like a low-volatility pause across the board.",
@@ -201,12 +208,5 @@
     "text": "$BTC rallied to $46,703.76, up 4.4% with a high of $47,279.22 and a low near $43,818.\n$ETH blew past $1,556, climbing 8.9% after hitting $1,574.21 and bottoming at $1,416.63, volume spiked over 438k.\n$BNB nudged up to $450.30, +3.6%, trading between $428.1 and $454.8 on solid 119k volume.\n\nWatch the $BTC quote-volume edge past $1.28 B; any shift there could clue in on the next price swing.",
     "postId": 400417499277887,
     "shareLink": "https://app.binance.com/uni-qr/cpos/400417499277887?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-18T20:59:33.174Z",
-    "theme": "leaders-laggards",
-    "text": "$EDEN surged 36.8% to $0.0802, trading a tight $0.058-$0.095 range and chewing through $31.7 M of volume. Meanwhile $SNDKB slipped 4.5% to $92.06, wobbling between $85.95 and $97.11 with $24.8 M traded. $XRP also fell, down 2.4% to $0.7692 after bouncing from $0.7483 to $0.7923 on a hefty $91.3 M turnover. Leaders roaring ahead, laggards getting hammered.",
-    "postId": 400328183447891,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/400328183447891?r=B492ZGBN&l=en"
   }
 ]
