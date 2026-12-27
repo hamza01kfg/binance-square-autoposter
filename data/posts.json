@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-27T21:18:46.960Z",
+    "theme": "morning-brief",
+    "text": "$BTC held near $49,830, up 0.94% in 24 h, bounced off a low of $48,966 and peaked at $50,419. $ETH nudged to $1,590, +0.91%, swung between $1,567 and $1,618. $BNB ticked $468, +0.41%, stayed tight in a $463.8-$473 range. Volume's solid for all three, $BTC around 12.6 k, $ETH 177 k, $BNB 52 k, so liquidity's still there. Keep an eye on whether $BTC can break that $50.4 k ceiling and if $ETH respects its $1,618 high; $BNB's narrow band suggests it'll need a catalyst to move out of the box. Nothing wild, just a calm shuffle across the board.",
+    "postId": 403517958860787,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/403517958860787?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-27T17:40:48.546Z",
     "theme": "breakout-watch",
     "text": "$TAO swung about 7.3% in the last 24 h, just a hair above its typical 6.7% daily window, basically business as usual. $UNI nudged 6.2% versus an average 6.0% range, also right in the normal band. $STRK moved a wider 13.4% slice of price, but that's actually tighter than its usual 15.7% swing, so nothing out of the ordinary there either. All three kept to their normal volatility grooves; no crazy spikes to write home about.",
@@ -201,12 +208,5 @@
     "text": "$BTC slipped to $46,518.67, down 1.56% in 24 h, after hitting a high of $47,453.42 and finding support near $46,147.98. Volume sat around 11,661 BTC, pushing quote volume past $545 M.\n\n$ETH nudged lower to $1,551.81, a 0.90% dip, with the day's range bounded by $1,570.15 up and $1,531.21 down. Trades summed to roughly 177,200 ETH, moving about $275 M in USDT.\n\n$BNB closed at $451.70, also down 0.90%, after testing $457.60 and holding above $446.80. Around 52,900 BNB exchanged, generating $23.9 M in quote volume.\n\nAll three slid modestly; keep an eye on the next resistance levels they brushed today. Looks like a calm pull-back across the board.",
     "postId": 400902152515590,
     "shareLink": "https://app.binance.com/uni-qr/cpos/400902152515590?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-20T02:48:39.597Z",
-    "theme": "leaders-laggards",
-    "text": "$ENA surged 6.7% to $0.1306, hitting $0.139 at the top and pulling in $46.2 M of volume. $WLD isn't far behind, up 5.2% to $0.2587, with a high of $0.2734 and $25.1 M traded. Meanwhile $STRK slipped 3.2% to $0.04449, low of $0.04378 and $15.1 M in volume. Gains on the left, losses on the right, just a typical 24-hour flip.",
-    "postId": 400767874978131,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/400767874978131?r=B492ZGBN&l=en"
   }
 ]
