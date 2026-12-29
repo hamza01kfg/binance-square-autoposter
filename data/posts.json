@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-29T05:15:52.441Z",
+    "theme": "relative-strength",
+    "text": "$ETH slipped 0.06% against $BTC, so it's losing a tiny bit of relative strength. Meanwhile $BTC nudged up 1.85% in USD terms. The 20-coin basket of top alts jumped 8.90%, easily outpacing $BTC's gain. Bottom line: $BTC held modest upside while the alt pack ran a much stronger sprint, and $ETH fell just a hair behind its own benchmark. Nothing wild, just the usual spread between the king and the rest.",
+    "postId": 403989103927879,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/403989103927879?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-29T00:52:50.372Z",
     "theme": "quiet-movers",
     "text": "$BTC's 24-hour swing was about 3.6%, well below its usual 4.8% range, roughly a third tighter than normal. $SOL moved in a similar band, 3.64% versus its typical 4.83%, so it's also somewhat tighter. $ZEC showed the biggest contraction: its range was 7.15% compared to an average of 12.18%, meaning it's about half the usual swing. All three were calmer than they normally are, but nothing crazy, just a tighter-than-usual day.",
@@ -201,12 +208,5 @@
     "text": "$BTC slipped to $44,631.9, down 4.58% in 24 h, after peaking at $46,795.09 and barely hugging the $44,468 low. $ETH fell harder, closing at $1,465.82, a 5.48% drop from the $1,551.66 high, while its floor stayed near $1,458.39. $BNB nudged down to $436.8, off 3.66% after touching $453.6 and staying just above $435.1. Volume stayed solid across the board, BTC traded ~21.1 k, ETH ~310 k, BNB ~87.5 k.\n\nWatch the $BTC price action around the $45 k level; a break either way could set the tone for the next session.",
     "postId": 401384983130905,
     "shareLink": "https://app.binance.com/uni-qr/cpos/401384983130905?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-21T14:50:29.769Z",
-    "theme": "leaders-laggards",
-    "text": "$HOME surged crazy, up ~134% to $0.00723, trading between $0.003 and $0.0082 with a huge $37.7 M quote volume. $NVDAB inched higher, +1.69% to $141.14, its range $138.72-$146.31 and $24.7 M in volume. Meanwhile $ONDO fell hard, -22.62% to $0.1594, barely moved off its low of $0.1587, and still pumped $32.7 M in trades. That's the pull-and-push vibe for the last day.",
-    "postId": 401299167895001,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/401299167895001?r=B492ZGBN&l=en"
   }
 ]
