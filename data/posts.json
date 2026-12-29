@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-29T19:29:15.000Z",
+    "theme": "quiet-movers",
+    "text": "$BNB's been pretty tight, the 24-hour swing sat at about 2 % while it usually roams near 3.8 %, so it's roughly a third narrower than normal. $SOL also felt the pinch, moving just over 3 % versus its typical 4.8 % range, about a quarter tighter. $BTC wasn't far behind, with a 3.27 % swing compared to a 4.81 % average, making its day a bit more subdued too. All three stayed inside slimmer bands than they normally do. Nothing wild, just a calmer-than-usual session.",
+    "postId": 404198829436116,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/404198829436116?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-29T14:51:04.061Z",
     "theme": "relative-strength",
     "text": "$ETH is pulling ahead of $BTC, up 1.23% in the BTC-denominated pair while $BTC slipped 0.43% on its own. The 20-coin basket of top alts posted a 2.64% gain, meaning the average alt outperformed $BTC by roughly three points. So $BTC's the laggard, $ETH's gaining relative strength, and the broader alt set is the strongest performer today. Nothing wild, just a modest shift toward the rest of the market.",
@@ -201,12 +208,5 @@
     "text": "$BTC's at $45,692.69, down 0.033% in 24 h, wobbling between a high of $46,085.11 and a low of $44,468. Volume hit 22,204 BTC. $ETH slipped to $1,495.32, off 0.956%, with a swing from $1,525.96 down to $1,458.39; 281,299 ETH traded. $BNB landed at $445, down 0.247%, after testing $448.30 and finding support near $435.10; 86,351 BNB changed hands. All three sat just under their daily peaks, so watch if they break back toward those highs. No big surprises, just a modest pullback across the board.",
     "postId": 401505542913858,
     "shareLink": "https://app.binance.com/uni-qr/cpos/401505542913858?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-21T23:29:22.340Z",
-    "theme": "daily-recap",
-    "text": "$BTC slipped to $44,936, down 3.07% with a high of $46,472 and a low of $44,468. Volume held around 20.5k BTC, pushing quote volume past $931 M.\n\n$ETH fell 3.63% to $1,482, after testing $1,543 before settling near $1,458. It churned through 303k ETH, generating about $453 M in quote volume.\n\n$BNB dropped 2.15% to $440.8, hovering between $435 and $451.6. Trade flow was 86.9k BNB, moving roughly $38 M in quote terms.\n\nWatch the next 24-hour $BTC volatility index, any spike could spill over to the alt-pair moves.",
-    "postId": 401426686763883,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/401426686763883?r=B492ZGBN&l=en"
   }
 ]
