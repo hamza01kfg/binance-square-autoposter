@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-30T22:41:44.649Z",
+    "theme": "daily-recap",
+    "text": "$BTC surged to $49,825, up 3.68% with a high of $49,999 and a low near $47,703. Volume hit about 20,082 BTC, pushing quote volume past $976 M.\n\n$ETH nudged up 3.39% to $1,588, peaking at $1,598 and dipping to $1,534. Roughly 272k ETH traded, generating $426.7 M in quote volume.\n\n$BNB crept higher 1.18% to $462.9, topping out at $466 and bottoming at $453.3. Around 85,290 BNB changed hands, worth $39.2 M in USDT.\n\nWatch the $BTC intraday range next session, the swing from $47.7K to $50K could test where the next support sits.",
+    "postId": 404600031396457,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/404600031396457?r=B492ZGBN&l=en"
+  },
+  {
     "date": "2026-12-30T18:55:26.777Z",
     "theme": "quiet-movers",
     "text": "$XRP's 24-hour swing was about 2.76%, well under its typical 4.05% range, that's roughly a third tighter than usual. It slipped a hair, down 0.56% to $0.7435.\n\n$HYPE moved within a 4.04% band, versus its average 4.68%, a bit narrower but still pretty close to normal. It nudged up 1.0% to $64.91.\n\nBoth pairs stayed pretty flat, nothing wild on the charts.",
@@ -201,12 +208,5 @@
     "text": "$ZEC surged hard, swinging about three times its normal daily range and ending the day around $729.6, up roughly 20 % in 24 h.\n\n$BTC's moves were noticeably wider too, the 24-hour spread hit about 9.8 % versus its typical 5.6 %, pushing the price to $47,193 with a 4.4 % gain.\n\n$BNB also broke out of its usual band, covering a 7.4 % range compared to the usual 4.5 %, and settled near $451, up just under 2 %.\n\nAll three tokens were more volatile than they normally are, but nothing else jumped out of the data.",
     "postId": 401987266972328,
     "shareLink": "https://app.binance.com/uni-qr/cpos/401987266972328?r=B492ZGBN&l=en"
-  },
-  {
-    "date": "2026-12-23T03:59:01.693Z",
-    "theme": "relative-strength",
-    "text": "$ETH slipped against $BTC, down 1.975% to 0.03226 BTC. Meanwhile $BTC rallied 2.675% in USD terms, outpacing the 20-coin basket whose average gain was just 0.165%. So BTC's beating the most-traded alts, and ETH's losing a bit of relative strength. Nothing wild, just $BTC pulling ahead while $ETH eases off.",
-    "postId": 401846851865250,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/401846851865250?r=B492ZGBN&l=en"
   }
 ]
